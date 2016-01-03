@@ -6,30 +6,53 @@ Required script for any of the other scripts to work with AnkhBot.  Be sure to r
 ## Word Scramble  
 
 [scramble.mrc](../blob/master/scramble.mrc)  
-Edit the variables at the beginning of the script before you load the script.  Otherwise, you will have to un-load and re-load the script for the changes to take effect.  
+Edit the variables and read the info at the beginning of the script before you load the script.  Otherwise, you will have to un-load and re-load the script for the changes to take effect.  
 
 The game is a TWO player word guessing game, where the bot will rearrange the letters of a five-letter word and whisper the scrambled word to the two players that have agreed to play against each other. The first player to successfully whisper the correct unscrambled word back to the bot will win the game as well as the amount of points that were agreed upon from the other player.
 
-Command List:
+**Command List:**
 
-**!scram on** = Mod Only. This command will enable the game in your channel.  
-**!scram off** = Mod Only. This command will disable the game in your channel.  
-**!scram** = This command will give an info message about how to play the game as well as additional commands.  
-**!scram #** = Example: !scram 100. This is for a user to start the game as player 1 with X amount of their points on the line. The bot will start a 90 second timer to wait for a second player to join.  
-**!scram # username** = Example: !scram 100 blasman. This command is for a user to start the game as player 1, but only the username at the end of the command will be able to join the game as player 2.  
-**!scram accept** = When there is a player 1 waiting for a player 2, this command will join the game as player 2.  
-**!scramstats** = This command will tell a user their overall win/loss record for the game, as well as their fastest time to win the game.  
-**!scramstats username** = This command will tell a user their win/loss record against the username in the command.  
-**!scramtop** = This command will list the top 5 players with the most wins, as well as the 5 fastest times to win the game.  
+**!scram on** ::: Mod Only. This command will enable the game in your channel.  
+**!scram off** ::: Mod Only. This command will disable the game in your channel.  
+**!scram** ::: This command will give an info message about how to play the game as well as additional commands.  
+**!scram #** ::: Example: !scram 100. This is for a user to start the game as player 1 with X amount of their points on the line. The bot will start a 90 second timer to wait for a second player to join.  
+**!scram # username** ::: Example: !scram 100 blasman. This command is for a user to start the game as player 1, but only the username at the end of the command will be able to join the game as player 2.  
+**!scram accept** ::: When there is a player 1 waiting for a player 2, this command will join the game as player 2.  
+**!scramstats** ::: This command will tell a user their overall win/loss record for the game, as well as their fastest time to win the game.  
+**!scramstats username** ::: This command will tell a user their win/loss record against the username in the command.  
+**!scramtop** ::: This command will list the top 5 players with the most wins, as well as the 5 fastest times to win the game.  
 
 ## Classic Slot Machine  
 
 [slots.classic.mrc](../blob/master/slots.classic.mrc)  
-Edit the variables at the beginning of the script before you load the script.  Otherwise, you will have to un-load and re-load the script for the changes to take effect.  
+Edit the variables and read the info at the beginning of the script before you load the script.  Otherwise, you will have to un-load and re-load the script for the changes to take effect.  
 
-Once you have the variables properly set up, type **!slot on** and **!slot off** to turn the game on and off in your channel.  Type **!slot #** to play the game. (example: **!slot 100**)
+This is a classic slot machine game for your channel.  
+
+**Command List:**  
+
+**!slot #** ::: plays the game and bets # amount of points on the slot machine.  (example: **!slot 100**)  
+**!slot** ::: typed by itself will give info on how to play the game as well as the link for the payout info.  http://i.imgur.com/ch5vQZ2.png  
+**!slot on** ::: Mod Only.  Turn the game on.
+**!slot off** ::: Mod Only.  Turn the game off.  
 
 It's also worth noting that I ran the script through a 1,000,000 times loop to get an idea of the overall odds of winning and losing. The variance was less than 0.1% in favor of the user. It only seems like the users win a lot simply because it's very easy to win 1x, 2x, and even 5x. However, it is very rare to get any of the other combinations of symbols.  
+
+## Classic Jackpot Machine  
+
+[jackpot.classic.mrc](../blob/master/jackpot.classic.mrc)  
+Edit the variables and read the info at the beginning of the script before you load the script.  Otherwise, you will have to un-load and re-load the script for the changes to take effect.  
+
+This is a classic jackpot slot machine.  There are nine emotes, and if you get any three in a row, you win the jackpot.  The jackpot amount keeps going up with each attempt at winning the jackpot.  The odds of winning are 1 in 81.  
+
+**Command List:**  
+
+**!jackpot** ::: plays the game.  
+**!jackpot stats** ::: this will tell you some basic stats of the jackpot... the current jackpot, the last winner, how much the last winner won, the total number of winners, and the total payouts.  
+**!jackpot on** ::: Mod Only.  Turn the game on.  
+**!jackpot off** ::: Mod Only.  Turn the game off.  
+**!jackpot set #** ::: Mod Only.  Manually set the current jackpot to #.  
+**!jackpot reset** ::: Mod Only.  DELETE all jackpot statistics.  
 
 ## !hosts Command  
 
