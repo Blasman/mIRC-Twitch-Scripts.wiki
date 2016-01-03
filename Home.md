@@ -34,7 +34,7 @@ This is a classic slot machine game for your channel.
 You may also type !slots instead of !slot, as they will both do the same.  
 **!slot #** ::: plays the game and bets # amount of points on the slot machine.  (example: **!slot 100**)  
 **!slot** ::: typed by itself will give info on how to play the game as well as the link for the payout info.  http://i.imgur.com/ch5vQZ2.png  
-**!slot on** ::: Mod Only.  Turn the game on.
+**!slot on** ::: Mod Only.  Turn the game on.  
 **!slot off** ::: Mod Only.  Turn the game off.  
 
 It's also worth noting that I ran the script through a 1,000,000 times loop to get an idea of the overall odds of winning and losing. The variance was less than 0.1% in favor of the user. It only seems like the users win a lot simply because it's very easy to win 1x, 2x, and even 5x. However, it is very rare to get any of the other combinations of symbols.  
