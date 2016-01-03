@@ -29,4 +29,9 @@ Edit the variables at the beginning of the script before you load the script.  O
 
 Once you have the variables properly set up, type **!slot on** and **!slot off** to turn the game on and off in your channel.  Type **!slot #** to play the game. (example: **!slot 100**)
 
-It's also worth noting that I ran the script through a 1,000,000 times loop to get an idea of the overall odds of winning and losing. The variance was less than 0.1% in favor of the user. It only seems like the users win a lot simply because it's very easy to win 1x, 2x, and even 5x. However, it is very rare to get any of the other combinations of symbols.
+It's also worth noting that I ran the script through a 1,000,000 times loop to get an idea of the overall odds of winning and losing. The variance was less than 0.1% in favor of the user. It only seems like the users win a lot simply because it's very easy to win 1x, 2x, and even 5x. However, it is very rare to get any of the other combinations of symbols.  
+
+## !hosts Command  
+
+[hosts.mrc](../blob/master/hosts.mrc)  
+Read the info in the script, and use your own Twitch User ID.  This is a simple **!hosts** command that will list everyone who is currently hosting your channel, in alphabetical order.  
