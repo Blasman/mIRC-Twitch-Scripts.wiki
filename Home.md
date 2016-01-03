@@ -31,6 +31,7 @@ This is a classic slot machine game for your channel.
 
 **Command List:**  
 
+You may also type !slots instead of !slot, as they will both do the same.  
 **!slot #** ::: plays the game and bets # amount of points on the slot machine.  (example: **!slot 100**)  
 **!slot** ::: typed by itself will give info on how to play the game as well as the link for the payout info.  http://i.imgur.com/ch5vQZ2.png  
 **!slot on** ::: Mod Only.  Turn the game on.
