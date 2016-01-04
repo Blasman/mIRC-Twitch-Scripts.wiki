@@ -1,11 +1,11 @@
 # Scripts
 
-[ankhbot.mrc](../blob/master/ankhbot.mrc)  
+[ankhbot.mrc](http://raw.githubusercontent.com/Blasman/mIRC-Twitch-Scripts/master/ankhbot.mrc)  
 Required script for any of the other scripts to work with AnkhBot.  Be sure to re-load the script if you change any of the variables in the "ON:LOAD" events at the beginning of the script.  
 
 ## Word Scramble  
 
-[scramble.mrc](../blob/master/scramble.mrc)  
+[scramble.mrc](http://raw.githubusercontent.com/Blasman/mIRC-Twitch-Scripts/master/scramble.mrc)  
 Edit the variables and read the info at the beginning of the script before you load the script.  Otherwise, you will have to un-load and re-load the script for the changes to take effect.  
 
 The game is a TWO player word guessing game, where the bot will rearrange the letters of a five-letter word and whisper the scrambled word to the two players that have agreed to play against each other. The first player to successfully whisper the correct unscrambled word back to the bot will win the game as well as the amount of points that were agreed upon from the other player.
@@ -24,7 +24,7 @@ The game is a TWO player word guessing game, where the bot will rearrange the le
 
 ## Classic Slot Machine  
 
-[slots.classic.mrc](../blob/master/slots.classic.mrc)  
+[slots.classic.mrc](http://raw.githubusercontent.com/Blasman/mIRC-Twitch-Scripts/master/slots.classic.mrc)  
 Edit the variables and read the info at the beginning of the script before you load the script.  Otherwise, you will have to un-load and re-load the script for the changes to take effect.  
 
 This is a classic slot machine game for your channel.  
@@ -41,7 +41,7 @@ It's also worth noting that I ran the script through a 1,000,000 times loop to g
 
 ## Classic Jackpot Machine  
 
-[jackpot.classic.mrc](../blob/master/jackpot.classic.mrc)  
+[jackpot.classic.mrc](http://raw.githubusercontent.com/Blasman/mIRC-Twitch-Scripts/master/jackpot.classic.mrc)  
 Edit the variables and read the info at the beginning of the script before you load the script.  Otherwise, you will have to un-load and re-load the script for the changes to take effect.  
 
 This is a classic jackpot slot machine.  There are nine emotes, and if you get any three in a row, you win the jackpot.  The jackpot amount keeps going up with each attempt at winning the jackpot.  The odds of winning are 1 in 81.  
@@ -57,5 +57,5 @@ This is a classic jackpot slot machine.  There are nine emotes, and if you get a
 
 ## !hosts Command  
 
-[hosts.mrc](../blob/master/hosts.mrc)  
+[hosts.mrc](http://raw.githubusercontent.com/Blasman/mIRC-Twitch-Scripts/master/hosts.mrc)  
 Read the info in the script, and use your own Twitch User ID.  This is a simple **!hosts** command that will list everyone who is currently hosting your channel, in alphabetical order.  
