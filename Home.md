@@ -58,4 +58,9 @@ This is a classic jackpot slot machine.  There are nine emotes, and if you get a
 ## !hosts Command  
 
 [hosts.mrc](http://raw.githubusercontent.com/Blasman/mIRC-Twitch-Scripts/master/hosts.mrc)  
-Read the info in the script, and use your own Twitch User ID.  This is a simple **!hosts** command that will list everyone who is currently hosting your channel, in alphabetical order.  
+Read the info in the script!  This is a simple **!hosts** command that will list everyone who is currently hosting your channel, in alphabetical order.  
+
+## Advanced AutoHost  
+
+[autohost.mrc](http://raw.githubusercontent.com/Blasman/mIRC-Twitch-Scripts/master/autohost.mrc)  
+Edit the variables and read the info at the beginning of the script before you load the script, and read the info in the script!  Read the commented sections in the script for info on available commands.  
