@@ -67,7 +67,7 @@ Read the info in the script!  This is a simple **!hosts** command that will list
 [autohost.mrc](http://raw.githubusercontent.com/Blasman/mIRC-Twitch-Scripts/master/autohost.mrc)  
 Edit the variables and read the info at the beginning of the script before you load the script, and read the info in the script!  Read the commented sections in the script for info on available commands.  
 
-## Random User  
+## Random User and Pay Active Users  
 
 [randuser.mrc](http://raw.githubusercontent.com/Blasman/mIRC-Twitch-Scripts/master/randuser.mrc)  
 This is a similar command to AnkhBot's $randuser, except it allows for more
