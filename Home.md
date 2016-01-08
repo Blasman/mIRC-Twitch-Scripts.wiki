@@ -58,6 +58,14 @@ This is a classic jackpot slot machine.  There are nine emotes, and if you get a
 **!jackpot set #** ::: Mod Only.  Manually set the current jackpot to #.  
 **!jackpot reset** ::: Mod Only.  DELETE all jackpot statistics.  
 
+## Rock, Paper, Scissors  
+
+[rps.mrc](http://raw.githubusercontent.com/Blasman/mIRC-Twitch-Scripts/master/rps.mrc)  
+Edit the variables and read the info at the beginning of the script before you load the script.  Otherwise, you will have to un-load and re-load the script for the changes to take effect.  
+
+This is a simple "Rock, Paper, Scissors" game for two players.  
+
+
 ## !hosts Command  
 
 [hosts.mrc](http://raw.githubusercontent.com/Blasman/mIRC-Twitch-Scripts/master/hosts.mrc)  
