@@ -8,7 +8,8 @@ Required script for most of the other scripts to work.  Be sure to re-load the s
 ## Word Scramble  
 
 [scramble.mrc](http://raw.githubusercontent.com/Blasman/mIRC-Twitch-Scripts/master/scramble.mrc)  
-Edit the variables and read the info at the beginning of the script before you load the script.  Otherwise, you will have to un-load and re-load the script for the changes to take effect.  
+[ScrambleWords.txt](http://raw.githubusercontent.com/Blasman/mIRC-Twitch-Scripts/master/ScrambleWords.txt)  
+Edit the variables and read the info at the beginning of the script before you load the script.  Otherwise, you will have to un-load and re-load the script for the changes to take effect.  Put the ScrambleWords.txt file into your mIRC root directory as well.  
 
 The game is a TWO player word guessing game, where the bot will rearrange the letters of a five-letter word and whisper the scrambled word to the two players that have agreed to play against each other. The first player to successfully whisper the correct unscrambled word back to the bot will win the game as well as the amount of points that were agreed upon from the other player.
 
