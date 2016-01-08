@@ -81,3 +81,8 @@ and they must have been active in the last 100 lines of chat.
 You can change the active time required from 1800 seconds by typing
 "!set activetime #" where # is the amount of time in seconds for a user to be
 considered active.  
+
+The other command is a !payactive command that is similar to AnkhBot's
+"!points add +viewers #" command, except that it will only give points to the users
+who have been active in the last 30 minutes (or what you set the time to) and have
+spoken in the last 100 lines of chat.  Simply "!payactive #"  
