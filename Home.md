@@ -63,8 +63,16 @@ This is a classic jackpot slot machine.  There are nine emotes, and if you get a
 [rps.mrc](http://raw.githubusercontent.com/Blasman/mIRC-Twitch-Scripts/master/rps.mrc)  
 Edit the variables and read the info at the beginning of the script before you load the script.  Otherwise, you will have to un-load and re-load the script for the changes to take effect.  
 
-This is a simple "Rock, Paper, Scissors" game for two players.  
+This is a simple "Rock, Paper, Scissors" game for two players.  Once two players agree to play the game against each other, they will both be whispered by the bot to enter their choice.  The results will be displayed in the main channel.  The winner will receive X points from the other player.  
 
+**Command List:**
+
+**!rps on** ::: Mod Only. This command will enable the game in your channel.  
+**!rps off** ::: Mod Only. This command will disable the game in your channel.  
+**!rps** ::: This command will give an info message about how to play the game as well as additional commands.  
+**!rps #** ::: Example: !rps 100. This is for a user to start the game as player 1 with X amount of their points on the line. The bot will start a 90 second timer to wait for a second player to join.  
+**!rps # username** ::: Example: !rps 100 blasman. This command is for a user to start the game as player 1, but only the username at the end of the command will be able to join the game as player 2.  
+**!rps accept** ::: When there is a player 1 waiting for a player 2, this command will join the game as player 2.  
 
 ## !hosts Command  
 
