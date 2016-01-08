@@ -1,7 +1,9 @@
 # Scripts
 
+## Required Scripts  
+
 [ankhbot.mrc](http://raw.githubusercontent.com/Blasman/mIRC-Twitch-Scripts/master/ankhbot.mrc)  
-Required script for any of the other scripts to work with AnkhBot.  Be sure to re-load the script if you change any of the variables in the "ON:LOAD" events at the beginning of the script.  
+Required script for most of the other scripts to work.  Be sure to re-load the script if you change any of the variables in the "ON:LOAD" events at the beginning of the script.  Other required scripts can be found in the [README.md](https://github.com/Blasman/mIRC-Twitch-Scripts/blob/master/README.md)  instructions.  
 
 ## Word Scramble  
 
@@ -64,3 +66,18 @@ Read the info in the script!  This is a simple **!hosts** command that will list
 
 [autohost.mrc](http://raw.githubusercontent.com/Blasman/mIRC-Twitch-Scripts/master/autohost.mrc)  
 Edit the variables and read the info at the beginning of the script before you load the script, and read the info in the script!  Read the commented sections in the script for info on available commands.  
+
+## Random User  
+
+[randuser.mrc](http://raw.githubusercontent.com/Blasman/mIRC-Twitch-Scripts/master/randuser.mrc)  
+This is a similar command to AnkhBot's $randuser, except it allows for more
+flexability when writing your own commands in mIRC.  Simply use $randuser in your
+mIRC commands to have the command pick a random ACTIVE user from chat.  Use
+$randotheruser to pick a random active user from chat that will not be the person
+who initiated the command, unless there are no other active users.  
+
+The default time for a user to be considered active is 1800 seconds (30 minutes),
+and they must have been active in the last 100 lines of chat.
+You can change the active time required from 1800 seconds by typing
+"!set activetime #" where # is the amount of time in seconds for a user to be
+considered active.  
