@@ -74,6 +74,17 @@ This is a simple "Rock, Paper, Scissors" game for two players.  Once two players
 **!rps # username** ::: Example: !rps 100 blasman. This command is for a user to start the game as player 1, but only the username at the end of the command will be able to join the game as player 2.  
 **!rps accept** ::: When there is a player 1 waiting for a player 2, this command will join the game as player 2.  
 
+## BlackJack  
+[blackjack.mrc](http://raw.githubusercontent.com/Blasman/mIRC-Twitch-Scripts/master/blackjack.mrc)  
+Edit the variables and read the info at the beginning of the script before you load the script.  Otherwise, you will have to un-load and re-load the script for the changes to take effect.  
+
+This is a one player BlackJack game.  It is an infinite decks game.  The bot will always stand on 17 or higher.  
+
+**!blackjack on** ::: Mod Only. This command will enable the game in your channel.  
+**!blackjack off** ::: Mod Only. This command will disable the game in your channel.  
+**!blackjack** ::: This command will give an info message about how to play the game.  
+**!blackjack #** ::: Example: !blackjack 100. This will begin the game with X amount of points as your wager.    
+
 ## !hosts Command  
 
 [hosts.mrc](http://raw.githubusercontent.com/Blasman/mIRC-Twitch-Scripts/master/hosts.mrc)  
