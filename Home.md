@@ -74,7 +74,22 @@ This is a simple "Rock, Paper, Scissors" game for two players.  Once two players
 **!rps # username** ::: Example: !rps 100 blasman. This command is for a user to start the game as player 1, but only the username at the end of the command will be able to join the game as player 2.  
 **!rps accept** ::: When there is a player 1 waiting for a player 2, this command will join the game as player 2.  
 
+## Casino Roulette  
+
+[roulette.mrc](http://raw.githubusercontent.com/Blasman/mIRC-Twitch-Scripts/master/roulette.mrc)  
+Edit the variables and read the info at the beginning of the script before you load the script.  Otherwise, you will have to un-load and re-load the script for the changes to take effect.  
+
+This is a classic single-zero Casino Roulette table.  It is similar to channel "heists" in the sense that everyone in the channel can bet on the same table at the same time.  You can set a maximum amount of channel currency that a user can bet for the entire table, as well as a minimum bet for any option on the table.  Therefor, a user can make multiple bets at the table on different options, just like at a real Casino.  See http://i.imgur.com/j7Fwytt.jpg for all betting options.  
+
+**Command List:**
+
+**!rbet on** ::: Mod Only. This command will enable the game in your channel.  
+**!rbet off** ::: Mod Only. This command will disable the game in your channel.  
+**!rbet** ::: This command will give an info message about how to play the game as well as additional commands.  
+**!rbet [option] [amount]** ::: Example: !rbet red 100. This is to make a wager at the table.  The example simply means that you bet 100 channel currency on "red."    
+
 ## BlackJack  
+
 [blackjack.mrc](http://raw.githubusercontent.com/Blasman/mIRC-Twitch-Scripts/master/blackjack.mrc)  
 Edit the variables and read the info at the beginning of the script before you load the script.  Otherwise, you will have to un-load and re-load the script for the changes to take effect.  
 
