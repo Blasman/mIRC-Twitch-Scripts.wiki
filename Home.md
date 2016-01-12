@@ -100,6 +100,22 @@ This is a one player BlackJack game.  It is an infinite decks game.  The bot wil
 **!blackjack** ::: This command will give an info message about how to play the game.  
 **!blackjack #** ::: Example: !blackjack 100. This will begin the game with X amount of points as your wager.    
 
+
+## Russian Roulette  
+
+[rr.mrc](http://raw.githubusercontent.com/Blasman/mIRC-Twitch-Scripts/master/rr.mrc)  
+Edit the variables and read the info at the beginning of the script before you load the script.  Otherwise, you will have to un-load and re-load the script for the changes to take effect.  
+
+This is a two player Russian Roulette game.  Two players pass a gun with six chambers in the cylinder to each other and take turns at taking a shot at themselves.  The player that gets shot loses X amount of channel currency to the other player.  Before the game begins, everyone else in the channel will have 90 seconds to place bets on who will be the survivor.  
+
+**!rr on** ::: Mod Only. This command will enable the game in your channel.  
+**!rr off** ::: Mod Only. This command will disable the game in your channel.  
+**!rr** ::: This command will give an info message about how to play the game as well as additional commands.  
+**!rr #** ::: Example: !rr 100. This is for a user to start the game as player 1 with X amount of their points on the line. The bot will start a 90 second timer to wait for a second player to join.  
+**!rr # username** ::: Example: !rr 100 blasman. This command is for a user to start the game as player 1, but only the username at the end of the command will be able to join the game as player 2.  
+**!rr accept** ::: When there is a player 1 waiting for a player 2, this command will join the game as player 2.  
+**!rrbet user #** ::: When betting is open, use this command to bet that either player will be the winner.  
+
 ## !hosts Command  
 
 [hosts.mrc](http://raw.githubusercontent.com/Blasman/mIRC-Twitch-Scripts/master/hosts.mrc)  
