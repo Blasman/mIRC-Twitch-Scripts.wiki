@@ -131,17 +131,14 @@ Edit the variables and read the info at the beginning of the script before you l
 [randuser.mrc](http://raw.githubusercontent.com/Blasman/mIRC-Twitch-Scripts/master/randuser.mrc)  
 This is a similar command to AnkhBot's $randuser, except it allows for more
 flexability when writing your own commands in mIRC.  Simply use $randuser in your
-mIRC commands to have the command pick a random ACTIVE user from chat.  Use
-$randotheruser to pick a random active user from chat that will not be the person
-who initiated the command, unless there are no other active users.  
+mIRC commands to have the command pick a random ACTIVE user from chat that is still in the channel.  See the info in the script for more variations of using $randuser.    
 
-The default time for a user to be considered active is 1800 seconds (30 minutes),
-and they must have been active in the last 100 lines of chat.
+The other command is a !payactive command that is similar to AnkhBot's
+"!points add +viewers #" command, except that it will only give points to the users
+who have been active in the last X seconds.  Simply type "!payactive [number of points]"  
+
+The default time for a user to be considered active is 1800 seconds (30 minutes).
 You can change the active time required from 1800 seconds by typing
 "!set activetime #" where # is the amount of time in seconds for a user to be
 considered active.  
 
-The other command is a !payactive command that is similar to AnkhBot's
-"!points add +viewers #" command, except that it will only give points to the users
-who have been active in the last 30 minutes (or what you set the time to) and have
-spoken in the last 100 lines of chat.  Simply "!payactive #"  
