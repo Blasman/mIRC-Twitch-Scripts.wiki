@@ -142,3 +142,7 @@ You can change the active time required from 1800 seconds by typing
 "!set activetime #" where # is the amount of time in seconds for a user to be
 considered active.  
 
+## Raids  
+
+[raids.mrc](http://raw.githubusercontent.com/Blasman/mIRC-Twitch-Scripts/master/raids.mrc)  
+This script is designed to help with Raiding other channels.  After typing "!raid username" the script will post a link to the raid target as well as the message to copy and paste.  It will spam the link and message three more times.  Twenty seconds after typing "!raid username," your bot will automatically join the channel to raid (your bot never leaves your own channel though).  Once YOU type the raid message into the channel that you are raiding (using your main Twitch account, not your bots, obviously), your bot will silently begin listening in on the channel that you are raiding.  For the next 90 seconds, whoever types your raid message into that chat (or whatever text you specify to match), will be added to the "raider list." After the 90 seconds are over, your bot will automatically part the channel that you are raiding and begin paying everyone who raided with you a specified amount of channel currency.  A text file called "raid_history.txt" will be kept in your mIRC folder, it will keep a list of when you raided a channel, and who raided with you as well.  There are many other commands, for a complete list type !raidhelp.
