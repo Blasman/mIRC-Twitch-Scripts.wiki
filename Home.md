@@ -3,7 +3,7 @@
 ## Required Scripts  
 
 [ankhbot.mrc](http://raw.githubusercontent.com/Blasman/mIRC-Twitch-Scripts/master/ankhbot.mrc)  
-Required script for most of the other scripts to work.  You will have to input some info upon loading the script.  If you change any of this info or enter it incorrectly, please read the info in the script on how to reset it.  Other required scripts can be found in the [README.md](https://github.com/Blasman/mIRC-Twitch-Scripts/blob/master/README.md)  instructions.  
+Required script for most of the other scripts to work.  You will have to input some info upon loading the script.  If you change any of this info or enter it incorrectly, please read the info in the script on how to reset it.  Other required scripts can be found in the [README.md](https://github.com/Blasman/mIRC-Twitch-Scripts/blob/master/README.md)  instructions.  This script also contains the "!games on" and "!games off" commands to enable and disable any of the other games scripts on this GitHub that you have loaded in mIRC.  
 
 ## Word Scramble  
 
