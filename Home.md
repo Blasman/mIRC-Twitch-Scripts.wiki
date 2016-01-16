@@ -135,7 +135,7 @@ mIRC commands to have the command pick a random ACTIVE user from chat that is st
 
 The other command is a !payactive command that is similar to AnkhBot's
 "!points add +viewers #" command, except that it will only give points to the users
-who have been active in the last X seconds (see below).  Simply type "!payactive [number of points]"  
+who have been active in the last X seconds (see below) *and* are still in your channel's viewerlist.  Simply type "!payactive [number of points]"  
 
 The default time for a user to be considered active is 1800 seconds (30 minutes).
 You can change the active time required from 1800 seconds by typing
