@@ -152,3 +152,11 @@ This script is designed to help with Raiding other channels.  After typing "!rai
 
 [give.mrc](http://raw.githubusercontent.com/Blasman/mIRC-Twitch-Scripts/master/give.mrc)  
 This is a simple !give command to give points to another user.  The built in give command in AnkhBot has various issues such as the ability to easily give points to users that don't exist.  This command addresses that issue as well as prevents the user from giving points to the streamer, the bot, or themselves.  If will only give points to a user who is currently ACTIVE and in the channel, therefor it requires the randuser.mrc script as well.  
+
+## Undocumented Scripts  
+
+Other scripts on this GitHub are:  
+[katana.mrc](http://raw.githubusercontent.com/Blasman/mIRC-Twitch-Scripts/master/katana.mrc) - a game made for twitch.tv/A_Colder_Vision   
+[predict.mrc](http://raw.githubusercontent.com/Blasman/mIRC-Twitch-Scripts/master/predict.mrc) - a script that I use for prediction games in my channel.  
+[queenulhu.duel.mrc](http://raw.githubusercontent.com/Blasman/mIRC-Twitch-Scripts/master/queenulhu.duel.mrc) - a game made for twitch.tv/queenulhu   
+[syphon.mrc](http://raw.githubusercontent.com/Blasman/mIRC-Twitch-Scripts/master/syphon.mrc) - a points raffle where everyone puts points into a pot, and the winner gets all the points entered.  
