@@ -142,6 +142,8 @@ You can change the active time required from 1800 seconds by typing
 "!set activetime #" where # is the amount of time in seconds for a user to be
 considered active.  
 
+There is also an OPTIONAL feature where you can add a number at the end of "!payactive #" so that it will give users a warning that the payactive is coming. Example: "!payactive 100 60" will display a message saying that in one minute (60 seconds) everyone who has been chatting in the last X minutes (what you set the payactive time to) will receive 100 points.  
+
 ## Raids  
 
 [raids.mrc](http://raw.githubusercontent.com/Blasman/mIRC-Twitch-Scripts/master/raids.mrc)  
