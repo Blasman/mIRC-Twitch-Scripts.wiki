@@ -57,6 +57,10 @@ This is a classic jackpot slot machine.  There are nine emotes, and if you get a
 **!jackpot off** ::: Mod Only.  Turn the game off.  
 **!jackpot set #** ::: Mod Only.  Manually set the current jackpot to #.  
 **!jackpot reset** ::: Mod Only.  DELETE all jackpot statistics.  
+**!jackpot bet #** ::: Mod Only.  Change the amount of channel currency that is spent on each play of !jackpot.  
+**!jackpot cd #** ::: Mod Only.  Change the cooldown time for !jackpot.  
+**!jackpot newpot #** ::: Mod Only.  Change the amount of channel currency that new !jackpot's will be set to after someone wins.  
+**!jackpot emotes emote1 emote2 emote3 emote4 emote5 emote6 emote7 emote8 emote9** ::: Mod Only.  Set the nine emotes that !jackpot uses by adding them to this command.  
 
 ## Rock, Paper, Scissors  
 
@@ -158,6 +162,7 @@ This is a simple !give command to give points to another user.  The built in giv
 ## Undocumented Scripts  
 
 Other scripts on this GitHub are:  
+[dice.mrc](http:///raw.githubusercontent.com/Blasman/mIRC-Twitch-Scripts/master/dice.mrc) - a !dice game, somewhat similar to Casino Roulette.  
 [katana.mrc](http://raw.githubusercontent.com/Blasman/mIRC-Twitch-Scripts/master/katana.mrc) - a game made for twitch.tv/A_Colder_Vision   
 [predict.mrc](http://raw.githubusercontent.com/Blasman/mIRC-Twitch-Scripts/master/predict.mrc) - a script that I use for prediction games in my channel.  
 [queenulhu.duel.mrc](http://raw.githubusercontent.com/Blasman/mIRC-Twitch-Scripts/master/queenulhu.duel.mrc) - a game made for twitch.tv/queenulhu   
