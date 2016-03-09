@@ -153,11 +153,28 @@ There is also an OPTIONAL feature where you can add a number at the end of "!pay
 [raids.mrc](http://raw.githubusercontent.com/Blasman/mIRC-Twitch-Scripts/master/raids.mrc)  
 This script is designed to help with Raiding other channels.  After typing "!raid username" the script will post a link to the raid target as well as the message to copy and paste.  It will spam the link and message three more times.  Twenty seconds after typing "!raid username," your bot will automatically join the channel to raid (your bot never leaves your own channel though).  Once YOU type the raid message into the channel that you are raiding (using your main Twitch account, not your bots, obviously), your bot will silently begin listening in on the channel that you are raiding.  For the next 90 seconds, whoever types your raid message into that chat (or whatever text you specify to match), will be added to the "raider list." After the 90 seconds are over, your bot will automatically part the channel that you are raiding and begin paying everyone who raided with you a specified amount of channel currency.  Raiders will only receive the payout ONCE, regardless of how many times they paste the raid message.  A text file called "raid_history.txt" will be kept in your mIRC folder, it will keep a list of when you raided a channel, and who raided with you as well.  There are many other commands, for a complete list type !raidhelp.  
 
-
 ## !give Command  
 
 [give.mrc](http://raw.githubusercontent.com/Blasman/mIRC-Twitch-Scripts/master/give.mrc)  
 This is a simple !give command to give points to another user.  The built in give command in AnkhBot has various issues such as the ability to easily give points to users that don't exist.  This command addresses that issue as well as prevents the user from giving points to the streamer, the bot, or themselves.  If will only give points to a user who is currently ACTIVE and in the channel, therefor it requires the randuser.mrc script as well.  
+
+## Mario Maker Level ID Script  
+
+[mario.maker.mrc](http://raw.githubusercontent.com/Blasman/mIRC-Twitch-Scripts/master/mario.maker.mrc)  
+This is a Mario Maker Level ID submission script. Users may submit Level ID's into a queue to be played by the streamer.  
+
+**!mm [on/off]** ::: Mod Only. Set the script as active and inactive.  
+**!mm cost #** ::: Mod Only. Set an optional currency cost for users to submit Level ID's. Default is 0.  
+**!mm max #** ::: Mod Only. Set the maximum amount of Level ID's allowed to be queued per user. Default is 1.  
+**!mm queue #** ::: Mod Only. Set the maximum amount of Level ID's allowed in the queue. Default is 0 (no limit).  
+**!mm history #** ::: Mod Only. Set the number of Level ID's to be kept in history. This is to prevent Level ID's from being resubmitted after already being played and removed from the current queue. Default is 0.  
+**!mm ban [level id]** ::: Mod Only. Add a Level ID to the blacklist so that it cannot be submitted to the queue.  
+**!mm followcheck [on/off]** ::: Mod Only. Set the script to only allow followers of the channel to submit Level ID's. Default is off.  
+**!nextid** ::: Mod Only. Display and advance to the next Level ID in the queue.  
+**!submit [level id]** ::: Submit a Level ID to the queue. This command may also be whispered.  
+**!currentid** ::: Display the current Level ID as well as the queue size.  
+
+Once the first Level ID is activated using !nextid, a text file named mm_current.txt will also be created in your mIRC directory that displays the current Level ID being played. You may use this text file with your broadcasting software to display the current Level ID on the stream.  
 
 ## Undocumented Scripts  
 
