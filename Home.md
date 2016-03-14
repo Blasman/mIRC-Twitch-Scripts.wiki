@@ -158,6 +158,14 @@ This script is designed to help with Raiding other channels.  After typing "!rai
 [give.mrc](http://raw.githubusercontent.com/Blasman/mIRC-Twitch-Scripts/master/give.mrc)  
 This is a simple !give command to give points to another user.  The built in give command in AnkhBot has various issues such as the ability to easily give points to users that don't exist.  This command addresses that issue as well as prevents the user from giving points to the streamer, the bot, or themselves.  If will only give points to a user who is currently ACTIVE and in the channel, therefor it requires the randuser.mrc script as well.  
 
+## !shoutout Command  
+
+[shoutout.mrc](http://raw.githubusercontent.com/Blasman/mIRC-Twitch-Scripts/master/shoutout.mrc)  
+This is a basic "caster command" used when promoting other streamers in your channel. It is different than AnkhBot's and most other bots shout out commands in the following ways:  
+- You can use any of the following commands for shout outs (easy to figure out how to edit as well): !caster !so !shoutout !follow !streamer !ally  
+- You may shout out multiple users using the command by adding the list of users after the command, separated by spaces (eg. !caster user1 user2 user3)  
+- The command checks the Twitch API to ensure that the name is a valid Twitch user, and retrieves the proper Twitch display name as well. If the user does not exist on Twitch, then either an error message will be displayed, or the name will be omitted from the list of users if shouting out multiple users.  
+
 ## Mario Maker Level ID Script  
 
 [mario.maker.mrc](http://raw.githubusercontent.com/Blasman/mIRC-Twitch-Scripts/master/mario.maker.mrc)  
