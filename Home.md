@@ -162,9 +162,10 @@ This is a simple !give command to give points to another user.  The built in giv
 
 [shoutout.mrc](http://raw.githubusercontent.com/Blasman/mIRC-Twitch-Scripts/master/shoutout.mrc)  
 This is a basic "caster command" used when promoting other streamers in your channel. It is different than AnkhBot's and most other bots shout out commands in the following ways:  
-- You can use any of the following commands for shout outs (easy to figure out how to edit as well): !caster !so !shoutout !follow !streamer !ally  
+- You can use any of the following commands for shout outs (easy to figure out how to edit in the script as well): !caster !so !shoutout !follow !streamer !ally  
 - You may shout out multiple users using the command by adding the list of users after the command, separated by spaces (eg. !caster user1 user2 user3)  
 - The command checks the Twitch API to ensure that the name is a valid Twitch user, and retrieves the proper Twitch display name as well. If the user does not exist on Twitch, then either an error message will be displayed, or the name will be omitted from the list of users if shouting out multiple users.  
+- The command automatically removes any @ characters from the target's name.  
 
 ## Mario Maker Level ID Script  
 
