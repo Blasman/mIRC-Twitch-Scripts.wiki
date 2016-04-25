@@ -194,4 +194,4 @@ Other scripts on this GitHub are:
 [queenulhu.duel.mrc](http://raw.githubusercontent.com/Blasman/mIRC-Twitch-Scripts/master/queenulhu.duel.mrc) - a game made for twitch.tv/queenulhu   
 [syphon.mrc](http://raw.githubusercontent.com/Blasman/mIRC-Twitch-Scripts/master/syphon.mrc) - a points raffle where everyone puts points into a pot, and the winner gets all the points entered.  
 [nowhosting.mrc](http://raw.githubusercontent.com/Blasman/mIRC-Twitch-Scripts/master/nowhosting.mrc) - displays a message in chat when you host another channel.  
-[highlight.mrc](http://raw.githubusercontent.com/Blasman/mIRC-Twitch-Scripts/master/highlight.mrc) - use "!highlight message" to make notes of what/when to highlight something that happened during the stream.  
+[highlight.mrc](http://raw.githubusercontent.com/Blasman/mIRC-Twitch-Scripts/master/highlight.mrc) - use "!highlight message" to make notes of what/when to highlight something that happened during the stream. Saves to a file called "highlights.txt" in your mIRC folder.  
