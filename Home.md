@@ -167,6 +167,14 @@ This is a basic "caster command" used when promoting other streamers in your cha
 - The command checks the Twitch API to ensure that the name is a valid Twitch user, and retrieves the proper Twitch display name as well. If the user does not exist on Twitch, then either an error message will be displayed, or the name will be omitted from the list of users if shouting out multiple users.  
 - The command automatically removes any @ characters from the target's name.  
 
+## !date Command  
+
+[followdate.mrc](http://raw.githubusercontent.com/Blasman/mIRC-Twitch-Scripts/master/followdate.mrc)  
+This is a !date command that will return how long and when a user first followed your Twitch channel.  
+- Mods may use !date by itself to get their own follow date, or they may use it with a users name after the !date command to get info of when another user followed the channel.  
+- Non-Mods may only use !date by itself to get their own follow date, and there is a one minute cooldown on the command.  
+- The command automatically removes any @ characters from the target's name.  
+
 ## Mario Maker Level ID Script  
 
 [mario.maker.mrc](http://raw.githubusercontent.com/Blasman/mIRC-Twitch-Scripts/master/mario.maker.mrc)  
