@@ -42,9 +42,35 @@ You may also type !slots instead of !slot, as they will both do the same.
 
 It's also worth noting that I ran the script through a 1,000,000 times loop to get an idea of the overall odds of winning and losing. The variance was less than 0.1% in favor of the user. It only seems like the users win a lot simply because it's very easy to win 1x, 2x, and even 5x. However, it is very rare to get any of the other combinations of symbols.  
 
+## Jackpot Version 2  
+
+[jackpot.v2.mrc](http://raw.githubusercontent.com/Blasman/mIRC-Twitch-Scripts/master/jackpot.v2.mrc)  
+Do not use in conjunction with Jackpot Classic.  
+
+This is a new and much improved version of Jackpot Classic. You will be asked to enter all needed information in input boxes when you first load the script. You may use as many emotes as you want (at least two, obviously) for the reels. You may set the odds of winning the jackpot to any percentage that you want, regardless of the number of emotes used. You can now right click your status or channel window in mIRC and select the "!JackPot" context menu that appears and easily view and set the following: enable/disable !jackpot, emotes used, cost to play, user cooldown, new pot amount, odds of winning, and current pot.  
+
+![Jackpot Version 2 Context Menu](http://i.imgur.com/Knkg9SE.png)
+
+**Command List:**  
+
+**!jackpot** ::: plays the game.  
+**!jackpot stats** ::: this will tell you some basic stats of the jackpot... the current jackpot, the last winner, how much the last winner won, the total number of winners, and the total payouts.  
+**!jackpot record** ::: this will tell you who won the largest !jackpot ever and how much it was for.  
+**!jackpot on** ::: Mod Only.  Turn the game on.  
+**!jackpot off** ::: Mod Only.  Turn the game off.  
+**!jackpot set #** ::: Mod Only.  Manually set the current jackpot to #.  
+**!jackpot odds #** ::: Mod Only.  Change the odds of winning the !jackpot.  
+**!jackpot reset** ::: Mod Only.  DELETE all jackpot statistics.  
+**!jackpot bet #** ::: Mod Only.  Change the amount of channel currency that is spent on each play of !jackpot.  
+**!jackpot cd #** ::: Mod Only.  Change the cooldown time for !jackpot.  
+**!jackpot newpot #** ::: Mod Only.  Change the amount of channel currency that new !jackpot's will be set to after someone wins.  
+**!jackpot emotes emote1 emote2** ::: Mod Only.  Set the emotes that !jackpot uses by adding them to this command. (at least two required)  
+
 ## Classic Jackpot Machine  
 
 [jackpot.classic.mrc](http://raw.githubusercontent.com/Blasman/mIRC-Twitch-Scripts/master/jackpot.classic.mrc)  
+Do not use in conjunction with Jackpot Version 2.  
+
 Edit the variables and read the info at the beginning of the script before you load the script.  Otherwise, you will have to un-load and re-load the script for the changes to take effect.  
 
 This is a classic jackpot slot machine.  There are nine emotes, and if you get any three in a row, you win the jackpot.  The jackpot amount keeps going up with each attempt at winning the jackpot.  The odds of winning are 1 in 81.  
