@@ -5,25 +5,41 @@
 [ankhbot.mrc](http://raw.githubusercontent.com/Blasman/mIRC-Twitch-Scripts/master/ankhbot.mrc)  
 Required script for most of the other scripts to work.  You will have to input some info upon loading the script.  If you change any of this info or enter it incorrectly, please read the info in the script on how to reset it.  Other required scripts can be found in the [README.md](https://github.com/Blasman/mIRC-Twitch-Scripts/blob/master/README.md)  instructions.  This script also contains the "!games on" and "!games off" commands to enable and disable any of the other games scripts on this GitHub that you have loaded in mIRC.  
 
-## Word Scramble  
+## Jackpot Version 2.1  
 
-[scramble.mrc](http://raw.githubusercontent.com/Blasman/mIRC-Twitch-Scripts/master/scramble.mrc)  
-[ScrambleWords.txt](http://raw.githubusercontent.com/Blasman/mIRC-Twitch-Scripts/master/ScrambleWords.txt)  
-Edit the variables and read the info at the beginning of the script before you load the script.  Otherwise, you will have to un-load and re-load the script for the changes to take effect.  Put the ScrambleWords.txt file into your mIRC root directory as well.  
+[jackpot.v2.mrc](http://raw.githubusercontent.com/Blasman/mIRC-Twitch-Scripts/master/jackpot.v2.mrc)  
+Do not use in conjunction with Jackpot Classic.  
+**Version 2.1 requires the updated ankhbot.mrc file. So please update your ankhbot.mrc before installing the new version of Jackpot!**  
 
-The game is a TWO player word guessing game, where the bot will rearrange the letters of a five-letter word and whisper the scrambled word to the two players that have agreed to play against each other. The first player to successfully whisper the correct unscrambled word back to the bot will win the game as well as the amount of points that were agreed upon from the other player.
+This is a new and much improved version of Jackpot Classic. You will be asked to enter all needed information in input boxes when you first load the script. You may use as many emotes as you want (at least two, obviously) for the reels. You may set the odds of winning the jackpot to any percentage that you want, regardless of the number of emotes used. You can now right click your status or channel window in mIRC and select the "!JackPot" context menu that appears and easily view and set the following: enable/disable !jackpot, emotes used, cost to play, user cooldown, new pot amount, odds of winning, current pot, all reels speeds, WHISPER mode, lever pull message, and jackbot lose message.  
 
-**Command List:**
+**What's added/different in Version 2.1 from Version 2.0:**  
 
-**!scram on** ::: Mod Only. This command will enable the game in your channel.  
-**!scram off** ::: Mod Only. This command will disable the game in your channel.  
-**!scram** ::: This command will give an info message about how to play the game as well as additional commands.  
-**!scram #** ::: Example: !scram 100. This is for a user to start the game as player 1 with X amount of their points on the line. The bot will start a 90 second timer to wait for a second player to join.  
-**!scram # username** ::: Example: !scram 100 blasman. This command is for a user to start the game as player 1, but only the username at the end of the command will be able to join the game as player 2.  
-**!scram accept** ::: When there is a player 1 waiting for a player 2, this command will join the game as player 2.  
-**!scramstats** ::: This command will tell a user their overall win/loss record for the game, as well as their fastest time to win the game.  
-**!scramstats username** ::: This command will tell a user their win/loss record against the username in the command.  
-**!scramtop** ::: This command will list the top 5 players with the most wins, as well as the 5 fastest times to win the game.  
+**Queue System:** The !jackpot is now QUEUED when multiple users try to activate it at the same time. No more waiting for the last person to finish before you are able to type !jackpot to play.  
+**Whisper Mode:** Mods can enable "whisper mode" on and off. When it is enabled and users type !jackpot in the chat, your bot will whisper them the game instead of outputting to the main channel. If a user WINS the !jackpot, your bot will still display the winning hype message in the main channel. The queue system also works when this mode is enabled.  
+**More Customization:** Added even more options to the context menu that allow you to easily customize the speeds for each reel, as well as the messages that the bot uses for the "pull message" and when a user loses the !jackpot.  
+**Stats Tracking:** The !jackpot now keeps track of all users number of games played, how much channel currency they have spent, and their total winnings. The command is !myjackpot and may be disabled in the context menu if desired.  
+
+![Jackpot Version 2 Context Menu](http://i.imgur.com/KU30MG7.png)
+![Jackpot Version 2 Context Menu](http://i.imgur.com/JU5Fxo5.png)
+![Jackpot Version 2 Context Menu](http://i.imgur.com/BMlYlCZ.png)
+
+**Command List:**  
+
+**!jackpot** ::: plays the game.  
+**!jackpot stats** ::: this will tell you some basic stats of the jackpot... the current jackpot, the last winner, how much the last winner won, the total number of winners, and the total payouts.  
+**!jackpot record** ::: this will tell you who won the largest !jackpot ever and how much it was for.  
+**!jackpot on** ::: Mod Only.  Turn the game on.  
+**!jackpot off** ::: Mod Only.  Turn the game off.  
+**!jackpot set #** ::: Mod Only.  Manually set the current jackpot to #.  
+**!jackpot odds #** ::: Mod Only.  Change the odds of winning the !jackpot.  
+**!jackpot whispers on** ::: Mod Only.  Turn on WHISPER mode.  
+**!jackpot whispers off** ::: Mod Only.  Turn off WHISPER mode.  
+**!jackpot bet #** ::: Mod Only.  Change the amount of channel currency that is spent on each play of !jackpot.  
+**!jackpot cd #** ::: Mod Only.  Change the cooldown time for !jackpot.  
+**!jackpot newpot #** ::: Mod Only.  Change the amount of channel currency that new !jackpot's will be set to after someone wins.  
+**!jackpot emotes emote1 emote2** ::: Mod Only.  Set the emotes that !jackpot uses by adding them to this command. (at least two required)  
+**!myjackpot** ::: Check your own individual !jackpot statistics. Mods may also use "!myjackpot username" to check another user. This command can be disabled in the context menu.  
 
 ## Classic Slot Machine  
 
@@ -41,30 +57,6 @@ You may also type !slots instead of !slot, as they will both do the same.
 **!slot off** ::: Mod Only.  Turn the game off.  
 
 It's also worth noting that I ran the script through a 1,000,000 times loop to get an idea of the overall odds of winning and losing. The variance was less than 0.1% in favor of the user. It only seems like the users win a lot simply because it's very easy to win 1x, 2x, and even 5x. However, it is very rare to get any of the other combinations of symbols.  
-
-## Jackpot Version 2  
-
-[jackpot.v2.mrc](http://raw.githubusercontent.com/Blasman/mIRC-Twitch-Scripts/master/jackpot.v2.mrc)  
-Do not use in conjunction with Jackpot Classic.  
-
-This is a new and much improved version of Jackpot Classic. You will be asked to enter all needed information in input boxes when you first load the script. You may use as many emotes as you want (at least two, obviously) for the reels. You may set the odds of winning the jackpot to any percentage that you want, regardless of the number of emotes used. You can now right click your status or channel window in mIRC and select the "!JackPot" context menu that appears and easily view and set the following: enable/disable !jackpot, emotes used, cost to play, user cooldown, new pot amount, odds of winning, and current pot.  
-
-![Jackpot Version 2 Context Menu](http://i.imgur.com/Knkg9SE.png)
-
-**Command List:**  
-
-**!jackpot** ::: plays the game.  
-**!jackpot stats** ::: this will tell you some basic stats of the jackpot... the current jackpot, the last winner, how much the last winner won, the total number of winners, and the total payouts.  
-**!jackpot record** ::: this will tell you who won the largest !jackpot ever and how much it was for.  
-**!jackpot on** ::: Mod Only.  Turn the game on.  
-**!jackpot off** ::: Mod Only.  Turn the game off.  
-**!jackpot set #** ::: Mod Only.  Manually set the current jackpot to #.  
-**!jackpot odds #** ::: Mod Only.  Change the odds of winning the !jackpot.  
-**!jackpot reset** ::: Mod Only.  DELETE all jackpot statistics.  
-**!jackpot bet #** ::: Mod Only.  Change the amount of channel currency that is spent on each play of !jackpot.  
-**!jackpot cd #** ::: Mod Only.  Change the cooldown time for !jackpot.  
-**!jackpot newpot #** ::: Mod Only.  Change the amount of channel currency that new !jackpot's will be set to after someone wins.  
-**!jackpot emotes emote1 emote2** ::: Mod Only.  Set the emotes that !jackpot uses by adding them to this command. (at least two required)  
 
 ## Classic Jackpot Machine  
 
@@ -87,6 +79,26 @@ This is a classic jackpot slot machine.  There are nine emotes, and if you get a
 **!jackpot cd #** ::: Mod Only.  Change the cooldown time for !jackpot.  
 **!jackpot newpot #** ::: Mod Only.  Change the amount of channel currency that new !jackpot's will be set to after someone wins.  
 **!jackpot emotes emote1 emote2 emote3 emote4 emote5 emote6 emote7 emote8 emote9** ::: Mod Only.  Set the nine emotes that !jackpot uses by adding them to this command.  
+
+## Word Scramble  
+
+[scramble.mrc](http://raw.githubusercontent.com/Blasman/mIRC-Twitch-Scripts/master/scramble.mrc)  
+[ScrambleWords.txt](http://raw.githubusercontent.com/Blasman/mIRC-Twitch-Scripts/master/ScrambleWords.txt)  
+Edit the variables and read the info at the beginning of the script before you load the script.  Otherwise, you will have to un-load and re-load the script for the changes to take effect.  Put the ScrambleWords.txt file into your mIRC root directory as well.  
+
+The game is a TWO player word guessing game, where the bot will rearrange the letters of a five-letter word and whisper the scrambled word to the two players that have agreed to play against each other. The first player to successfully whisper the correct unscrambled word back to the bot will win the game as well as the amount of points that were agreed upon from the other player.
+
+**Command List:**
+
+**!scram on** ::: Mod Only. This command will enable the game in your channel.  
+**!scram off** ::: Mod Only. This command will disable the game in your channel.  
+**!scram** ::: This command will give an info message about how to play the game as well as additional commands.  
+**!scram #** ::: Example: !scram 100. This is for a user to start the game as player 1 with X amount of their points on the line. The bot will start a 90 second timer to wait for a second player to join.  
+**!scram # username** ::: Example: !scram 100 blasman. This command is for a user to start the game as player 1, but only the username at the end of the command will be able to join the game as player 2.  
+**!scram accept** ::: When there is a player 1 waiting for a player 2, this command will join the game as player 2.  
+**!scramstats** ::: This command will tell a user their overall win/loss record for the game, as well as their fastest time to win the game.  
+**!scramstats username** ::: This command will tell a user their win/loss record against the username in the command.  
+**!scramtop** ::: This command will list the top 5 players with the most wins, as well as the 5 fastest times to win the game.  
 
 ## Rock, Paper, Scissors  
 
@@ -129,7 +141,6 @@ This is a one player BlackJack game.  It is an infinite decks game.  The bot wil
 **!blackjack off** ::: Mod Only. This command will disable the game in your channel.  
 **!blackjack** ::: This command will give an info message about how to play the game.  
 **!blackjack #** ::: Example: !blackjack 100. This will begin the game with X amount of points as your wager.    
-
 
 ## Russian Roulette  
 
