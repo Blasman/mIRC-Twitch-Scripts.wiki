@@ -1,5 +1,3 @@
-# Scripts
-
 ## Required Scripts  
 
 [ankhbot.mrc](http://raw.githubusercontent.com/Blasman/mIRC-Twitch-Scripts/master/ankhbot.mrc)  
