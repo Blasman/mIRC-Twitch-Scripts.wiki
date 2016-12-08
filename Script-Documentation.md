@@ -49,13 +49,13 @@ This is a new and much improved version of Slot Machine Classic, although the re
 
 **Game Details:**  
 
-The game requires you to specify seven emotes to be used. The user needs to match three emotes to win. The seven emotes are worth 1x, 2x, 3x, 5x, 10x, 25x, and 50x the users bet.  
+The game requires you to specify seven emotes to be used. The user needs to match three emotes to win. The seven emotes are worth 1x, 2x, 3x, 5x, 10x, 25x, and 50x the users bet. The lower the payout multiplier, the higher the odds of receiving that multiplier during any given winning game.  
 
 The "houseedge" option needs some explanation as it can be confusing. The default value is "0" which means that the user will break even in the long term. At this value, the odds of getting a winning spin on the !slot is 31.33%. If set to "100" then the user will ALWAYS lose. If it is set to "-100" then the user will ALWAYS win.  
 Some other examples:  
-If the value is set to "-45.624" then the user will win TWICE as much in the long term. For every 1 point wagered, they will win 2 points back.  
-If the value is set to "-4.5624" then the user will win 10 percent more in the long term. For every 10 points wagered, they will win 11 points back.  
-If the value is set to "50" then the user will DOUBLE their losses. They will win 1 point for every 2 points wagered.  
+If the value is set to "-45.624" then the user will win TWICE as much in the long term. For every 1 point wagered, they will win 2 points back. This is because they will be getting a winning spin twice as often, 62.66% of the time instead of 31.33% of the time.  
+If the value is set to "-4.5624" then the user will win 10% more in the long term. For every 10 points wagered, they will win 11 points back. This is because they will be getting a winning spin 10% more often, 34.46% of the time instead of 31.33% of the time.  
+If the value is set to "50" then the user will DOUBLE their losses. They will win 1 point for every 2 points wagered. This is because they will be getting a winning spin half as often, 15.67% of the time instead of 31.33% of the time.  
 
 I also have some basic FFZ emotes that may be used for the Slot Machine at http://www.frankerfacez.com/emoticons/user/blasman13 if desired. Note that these will not display correctly if using the WHISPER mode.  
 
