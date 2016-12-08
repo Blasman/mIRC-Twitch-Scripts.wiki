@@ -39,22 +39,41 @@ This is a new and much improved version of Jackpot Classic. You will be asked to
 **!jackpot emotes emote1 emote2** ::: Mod Only.  Set the emotes that !jackpot uses by adding them to this command. (at least two required)  
 **!myjackpot** ::: Check your own individual !jackpot statistics. Mods may also use "!myjackpot username" to check another user. This command can be disabled in the context menu.  
 
-## Classic Slot Machine  
+## Slots Version 2.0 BETA  
 
-[slots.classic.mrc](http://raw.githubusercontent.com/Blasman/mIRC-Twitch-Scripts/master/slots.classic.mrc)  
-Edit the variables and read the info at the beginning of the script before you load the script.  Otherwise, you will have to un-load and re-load the script for the changes to take effect.  
+[slots.v2.mrc](http://raw.githubusercontent.com/Blasman/mIRC-Twitch-Scripts/master/slots.v2.mrc)  
+Do not use in conjunction with Slot Machine Classic.  
+**Please be sure that you are using the LATEST ankhbot.mrc file from this GitHub, otherwise this game may not work.**    
 
-This is a classic slot machine game for your channel.  
+This is a new and much improved version of Slot Machine Classic, although the reels and payouts are much different. You will be asked to enter most information in input boxes when you first load the script.  You can right click your status or channel window in mIRC and select the "!Slot" context menu that appears and easily view and set the following: enable/disable !slot, emotes used, cost to play, user cooldown, house edge/odds of winning, all reels speeds, WHISPER mode, lever pull message, and slot lose message.  
+
+**Game Details:**  
+
+The game requires you to specify seven emotes to be used. The user needs to match three emotes to win. The seven emotes are worth 1x, 2x, 3x, 5x, 10x, 25x, and 50x the users bet.  
+
+The "houseedge" option needs some explanation as it can be confusing. The default value is "0" which means that the user will break even in the long term. At this value, the odds of getting a winning spin on the !slot is 31.33%. If set to "100" then the user will ALWAYS lose. If it is set to "-100" then the user will ALWAYS win.  
+Some other examples:  
+If the value is set to "-45.624" then the user will win TWICE as much in the long term. For every 1 point wagered, they will win 2 points back.  
+If the value is set to "-4.5624" then the user will win 10 percent more in the long term. For every 10 points wagered, they will win 11 points back.  
+If the value is set to "50" then the user will DOUBLE their losses. They will win 1 point for every 2 points wagered.  
+
+I also have some basic FFZ emotes that may be used for the Slot Machine at http://www.frankerfacez.com/emoticons/user/blasman13 if desired. Note that these will not display correctly if using the WHISPER mode.  
 
 **Command List:**  
 
 You may also type !slots instead of !slot, as they will both do the same.  
 **!slot #** ::: plays the game and bets # amount of points on the slot machine.  (example: **!slot 100**)  
-**!slot** ::: typed by itself will give info on how to play the game as well as the link for the payout info.  http://i.imgur.com/ch5vQZ2.png  
+**!slot** ::: typed by itself will give info on how to play the game.  
 **!slot on** ::: Mod Only.  Turn the game on.  
 **!slot off** ::: Mod Only.  Turn the game off.  
-
-It's also worth noting that I ran the script through a 1,000,000 times loop to get an idea of the overall odds of winning and losing. The variance was less than 0.1% in favor of the user. It only seems like the users win a lot simply because it's very easy to win 1x, 2x, and even 5x. However, it is very rare to get any of the other combinations of symbols.  
+**!slot houseedge #** ::: Mod Only.  Change the houseedge of the !slot.  
+**!slot whispers on** ::: Mod Only.  Turn on WHISPER mode.  
+**!slot whispers off** ::: Mod Only.  Turn off WHISPER mode.  
+**!slot minbet #** ::: Mod Only.  Change the minimum amount of channel currency that is required to be wagered for a game of !slot.  
+**!slot maxbet #** ::: Mod Only.  Change the maximum amount of channel currency that is required to be wagered for a game of !slot.  
+**!slot cd #** ::: Mod Only.  Change the cooldown time for !slot.  
+**!slot emotes emote1 emote2** ::: Mod Only.  Set the emotes that !slot uses by adding them to this command.  
+**!myslot** ::: Check your own individual !slot statistics. Mods may also use "!myslot username" to check another user. This command can be disabled in the context menu.  
 
 ## Classic Jackpot Machine  
 
@@ -77,6 +96,24 @@ This is a classic jackpot slot machine.  There are nine emotes, and if you get a
 **!jackpot cd #** ::: Mod Only.  Change the cooldown time for !jackpot.  
 **!jackpot newpot #** ::: Mod Only.  Change the amount of channel currency that new !jackpot's will be set to after someone wins.  
 **!jackpot emotes emote1 emote2 emote3 emote4 emote5 emote6 emote7 emote8 emote9** ::: Mod Only.  Set the nine emotes that !jackpot uses by adding them to this command.  
+
+## Classic Slot Machine  
+
+[slots.classic.mrc](http://raw.githubusercontent.com/Blasman/mIRC-Twitch-Scripts/master/slots.classic.mrc)  
+Do not use in conjunction with Slots Version 2.  
+Edit the variables and read the info at the beginning of the script before you load the script.  Otherwise, you will have to un-load and re-load the script for the changes to take effect.  
+
+This is a classic slot machine game for your channel.  
+
+**Command List:**  
+
+You may also type !slots instead of !slot, as they will both do the same.  
+**!slot #** ::: plays the game and bets # amount of points on the slot machine.  (example: **!slot 100**)  
+**!slot** ::: typed by itself will give info on how to play the game as well as the link for the payout info.  http://i.imgur.com/ch5vQZ2.png  
+**!slot on** ::: Mod Only.  Turn the game on.  
+**!slot off** ::: Mod Only.  Turn the game off.  
+
+It's also worth noting that I ran the script through a 1,000,000 times loop to get an idea of the overall odds of winning and losing. The variance was less than 0.1% in favor of the user. It only seems like the users win a lot simply because it's very easy to win 1x, 2x, and even 5x. However, it is very rare to get any of the other combinations of symbols.  
 
 ## Word Scramble  
 
