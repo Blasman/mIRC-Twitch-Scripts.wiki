@@ -7,7 +7,8 @@ Required script for most of the other scripts to work.  You will have to input s
 
 [jackpot.v2.mrc](http://raw.githubusercontent.com/Blasman/mIRC-Twitch-Scripts/master/jackpot.v2.mrc)  
 Do not use in conjunction with Jackpot Classic.  
-**Version 2.1 requires the updated ankhbot.mrc file. So please update your ankhbot.mrc before installing the new version of Jackpot!**  
+
+**IMPORTANT: Version 2.1 requires the updated ankhbot.mrc file. So please update your ankhbot.mrc before installing the new version of Jackpot!**  
 
 This is a new and much improved version of Jackpot Classic. You will be asked to enter all needed information in input boxes when you first load the script. You may use as many emotes as you want (at least two, obviously) for the reels. You may set the odds of winning the jackpot to any percentage that you want, regardless of the number of emotes used. You can now right click your status or channel window in mIRC and select the "!JackPot" context menu that appears and easily view and set the following: enable/disable !jackpot, emotes used, cost to play, user cooldown, new pot amount, odds of winning, current pot, all reels speeds, WHISPER mode, lever pull message, and jackbot lose message.  
 
@@ -43,7 +44,8 @@ This is a new and much improved version of Jackpot Classic. You will be asked to
 
 [slots.v2.mrc](http://raw.githubusercontent.com/Blasman/mIRC-Twitch-Scripts/master/slots.v2.mrc)  
 Do not use in conjunction with Slot Machine Classic.  
-**Please be sure that you are using the LATEST ankhbot.mrc file from this GitHub, otherwise this game may not work.**    
+
+**IMPORTANT: Please be sure that you are using the LATEST ankhbot.mrc file from this GitHub, otherwise this game may not work.**    
 
 This is a new and much improved version of Slot Machine Classic, although the reels and payouts are much different. You will be asked to enter most information in input boxes when you first load the script.  You can right click your status or channel window in mIRC and select the "!Slot" context menu that appears and easily view and set the following: enable/disable !slot, emotes used, cost to play, user cooldown, house edge/odds of winning, all reels speeds, WHISPER mode, lever pull message, and slot lose message.  
 
@@ -101,6 +103,7 @@ This is a classic jackpot slot machine.  There are nine emotes, and if you get a
 
 [slots.classic.mrc](http://raw.githubusercontent.com/Blasman/mIRC-Twitch-Scripts/master/slots.classic.mrc)  
 Do not use in conjunction with Slots Version 2.  
+
 Edit the variables and read the info at the beginning of the script before you load the script.  Otherwise, you will have to un-load and re-load the script for the changes to take effect.  
 
 This is a classic slot machine game for your channel.  
