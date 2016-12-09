@@ -40,7 +40,7 @@ This is a new and much improved version of Jackpot Classic. You will be asked to
 **!jackpot emotes emote1 emote2** ::: Mod Only.  Set the emotes that !jackpot uses by adding them to this command. (at least two required)  
 **!myjackpot** ::: Check your own individual !jackpot statistics. Mods may also use "!myjackpot username" to check another user. This command can be disabled in the context menu.  
 
-## Slots Version 2.0 BETA  
+## Slots Version 2.0  
 
 [slots.v2.mrc](http://raw.githubusercontent.com/Blasman/mIRC-Twitch-Scripts/master/slots.v2.mrc)  
 Do not use in conjunction with Slot Machine Classic.  
