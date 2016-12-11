@@ -80,7 +80,7 @@ You may also type !slots instead of !slot, as they will both do the same.
 ## Classic Jackpot Machine  
 
 [jackpot.classic.mrc](http://raw.githubusercontent.com/Blasman/mIRC-Twitch-Scripts/master/jackpot.classic.mrc)  
-Do not use in conjunction with Jackpot Version 2.  
+**It is highly recommended that you install [Jackpot Version 2](https://github.com/Blasman/mIRC-Twitch-Scripts/wiki/Script-Documentation#jackpot-version-21) instead of Classic Jackpot Machine, as Jackpot Version 2 is a much newer and superior version of the game. Do not use Classic Jackpot Machine in conjunction with Jackpot Version 2.**  
 
 Edit the variables and read the info at the beginning of the script before you load the script.  Otherwise, you will have to un-load and re-load the script for the changes to take effect.  
 
@@ -102,7 +102,7 @@ This is a classic jackpot slot machine.  There are nine emotes, and if you get a
 ## Classic Slot Machine  
 
 [slots.classic.mrc](http://raw.githubusercontent.com/Blasman/mIRC-Twitch-Scripts/master/slots.classic.mrc)  
-Do not use in conjunction with Slots Version 2.  
+**It is highly recommended that you install [Slots Version 2](https://github.com/Blasman/mIRC-Twitch-Scripts/wiki/Script-Documentation#slots-version-20) instead of Classic Slot Machine, as Slots Version 2 is a much newer and superior version of the game. Do not use Classic Slot Machine in conjunction with Slots Version 2.**  
 
 Edit the variables and read the info at the beginning of the script before you load the script.  Otherwise, you will have to un-load and re-load the script for the changes to take effect.  
 
