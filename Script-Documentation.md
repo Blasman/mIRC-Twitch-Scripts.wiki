@@ -10,6 +10,8 @@ Do not use in conjunction with Jackpot Classic.
 
 **IMPORTANT: Version 2.1 requires the updated BlasBot.mrc file. So please update your BlasBot.mrc before installing the new version of Jackpot!**  
 
+![!Jackpot Command Example](http://i.imgur.com/J9ADd0S.png)  
+
 This is a new and much improved version of Jackpot Classic. You will be asked to enter all needed information in input boxes when you first load the script. You may use as many emotes as you want (at least two, obviously) for the reels. You may set the odds of winning the jackpot to any percentage that you want, regardless of the number of emotes used. You can now right click your status or channel window in mIRC and select the "!JackPot" context menu that appears and easily view and set the following: enable/disable !jackpot, emotes used, cost to play, user cooldown, new pot amount, odds of winning, current pot, all reels speeds, WHISPER mode, lever pull message, and jackbot lose message.  
 
 **What's added/different in Version 2.1 from Version 2.0:**  
@@ -45,7 +47,9 @@ This is a new and much improved version of Jackpot Classic. You will be asked to
 [slots.v2.mrc](http://raw.githubusercontent.com/Blasman/mIRC-Twitch-Scripts/master/slots.v2.mrc)  
 Do not use in conjunction with Slot Machine Classic.  
 
-**IMPORTANT: Please be sure that you are using the LATEST BlasBot.mrc file from this GitHub, otherwise this game may not work.**    
+**IMPORTANT: Please be sure that you are using the LATEST BlasBot.mrc file from this GitHub, otherwise this game may not work.**  
+
+![!Slot Machine Example](http://i.imgur.com/QoWDGAf.png)  
 
 This is a new and much improved version of Slot Machine Classic, although the reels and payouts are much different. You will be asked to enter most information in input boxes when you first load the script.  You can right click your status or channel window in mIRC and select the "!Slot" context menu that appears and easily view and set the following: enable/disable !slot, emotes used, cost to play, user cooldown, house edge/odds of winning, all reels speeds, WHISPER mode, lever pull message, and slot lose message.  
 
@@ -58,6 +62,18 @@ Some other examples:
 If the value is set to "-45.624" then the user will win TWICE as much in the long term. For every 1 point wagered, they will win 2 points back. This is because they will be getting a winning spin twice as often, 62.66% of the time instead of 31.33% of the time.  
 If the value is set to "-4.5624" then the user will win 10% more in the long term. For every 10 points wagered, they will win 11 points back. This is because they will be getting a winning spin 10% more often, 34.46% of the time instead of 31.33% of the time.  
 If the value is set to "50" then the user will DOUBLE their losses. They will win 1 point for every 2 points wagered. This is because they will be getting a winning spin half as often, 15.67% of the time instead of 31.33% of the time.  
+
+**More technical details:**  
+
+With a "houseedge" of 0, the following are the odds of the outcome on any given slot game:  
+lose = 68.67%  
+1x  = 14.286%  
+2x  =  7.143%  
+3x  =  4.762%  
+5x  =  2.857%  
+10x =  1.429%  
+25x =  0.571%  
+50x =  0.286%  
 
 I also have some basic FFZ emotes that may be used for the Slot Machine at http://www.frankerfacez.com/emoticons/user/blasman13 if desired. Note that these will not display correctly if using the WHISPER mode.  
 
@@ -77,46 +93,30 @@ You may also type !slots instead of !slot, as they will both do the same.
 **!slot emotes emote1 emote2** ::: Mod Only.  Set the emotes that !slot uses by adding them to this command.  
 **!myslot** ::: Check your own individual !slot statistics. Mods may also use "!myslot username" to check another user. This command can be disabled in the context menu.  
 
-## Classic Jackpot Machine  
+## !PayActive Command and Enhanced $randuser Function  
 
-[jackpot.classic.mrc](http://raw.githubusercontent.com/Blasman/mIRC-Twitch-Scripts/master/jackpot.classic.mrc)  
-**It is highly recommended that you install [Jackpot Version 2](https://github.com/Blasman/mIRC-Twitch-Scripts/wiki/Script-Documentation#jackpot-version-21) instead of Classic Jackpot Machine, as Jackpot Version 2 is a much newer and superior version of the game. Do not use Classic Jackpot Machine in conjunction with Jackpot Version 2.**  
+[payactive.mrc](http://raw.githubusercontent.com/Blasman/mIRC-Twitch-Scripts/master/payactive.mrc)  
 
-Edit the variables and read the info at the beginning of the script before you load the script.  Otherwise, you will have to un-load and re-load the script for the changes to take effect.  
+![!PayActive Command Example 01](http://i.imgur.com/0xmTXjM.png)
+![!PayActive Command Example 02](http://i.imgur.com/eyi2u37.png)  
 
-This is a classic jackpot slot machine.  There are nine emotes, and if you get any three in a row, you win the jackpot.  The jackpot amount keeps going up with each attempt at winning the jackpot.  The odds of winning are 1 in 81.  
+This script contains the !payactive command that is similar to AnkhBot's "!points add +viewers #" command, except that it will only give points to the users who have been active in the last X seconds (see below) *and* are still in your channel's viewerlist.  Simply type "!payactive [number of points] [optional timer]"  
 
-**Command List:**  
+The default time for a user to be considered active is 1800 seconds (30 minutes). You can change the active time required from 1800 seconds by typing "!set activetime #" where # is the amount of time in seconds for a user to be considered active.  
 
-**!jackpot** ::: plays the game.  
-**!jackpot stats** ::: this will tell you some basic stats of the jackpot... the current jackpot, the last winner, how much the last winner won, the total number of winners, and the total payouts.  
-**!jackpot on** ::: Mod Only.  Turn the game on.  
-**!jackpot off** ::: Mod Only.  Turn the game off.  
-**!jackpot set #** ::: Mod Only.  Manually set the current jackpot to #.  
-**!jackpot reset** ::: Mod Only.  DELETE all jackpot statistics.  
-**!jackpot bet #** ::: Mod Only.  Change the amount of channel currency that is spent on each play of !jackpot.  
-**!jackpot cd #** ::: Mod Only.  Change the cooldown time for !jackpot.  
-**!jackpot newpot #** ::: Mod Only.  Change the amount of channel currency that new !jackpot's will be set to after someone wins.  
-**!jackpot emotes emote1 emote2 emote3 emote4 emote5 emote6 emote7 emote8 emote9** ::: Mod Only.  Set the nine emotes that !jackpot uses by adding them to this command.  
+There is also an OPTIONAL feature where you can add a number at the end of "!payactive #" so that it will give users a warning that the payactive is coming. Example: "!payactive 100 60" will display a message saying that in one minute (60 seconds) everyone who has been chatting in the last X minutes (what you set the payactive time to) will receive 100 points.  
 
-## Classic Slot Machine  
+This script also contains a function similar to AnkhBot's $randuser, except that it allows for more flexability when writing your own commands in mIRC. Simply use $randuser in your mIRC commands to have the command pick a random ACTIVE user from chat that is still in the channel. It can also omit the user triggering the command and/or the streamer as a random target. Read the info in the script for more variations of using $randuser.  
 
-[slots.classic.mrc](http://raw.githubusercontent.com/Blasman/mIRC-Twitch-Scripts/master/slots.classic.mrc)  
-**It is highly recommended that you install [Slots Version 2](https://github.com/Blasman/mIRC-Twitch-Scripts/wiki/Script-Documentation#slots-version-20) instead of Classic Slot Machine, as Slots Version 2 is a much newer and superior version of the game. Do not use Classic Slot Machine in conjunction with Slots Version 2.**  
+## Raids  
 
-Edit the variables and read the info at the beginning of the script before you load the script.  Otherwise, you will have to un-load and re-load the script for the changes to take effect.  
+[raids.mrc](http://raw.githubusercontent.com/Blasman/mIRC-Twitch-Scripts/master/raids.mrc)  
 
-This is a classic slot machine game for your channel.  
+![Raids Script Example](http://i.imgur.com/HlS2k2F.png)
+![Raids Script Example](http://i.imgur.com/dMlGwbw.png)
+![Raids Script Example](http://i.imgur.com/H6yudLV.png)  
 
-**Command List:**  
-
-You may also type !slots instead of !slot, as they will both do the same.  
-**!slot #** ::: plays the game and bets # amount of points on the slot machine.  (example: **!slot 100**)  
-**!slot** ::: typed by itself will give info on how to play the game as well as the link for the payout info.  http://i.imgur.com/ch5vQZ2.png  
-**!slot on** ::: Mod Only.  Turn the game on.  
-**!slot off** ::: Mod Only.  Turn the game off.  
-
-It's also worth noting that I ran the script through a 1,000,000 times loop to get an idea of the overall odds of winning and losing. The variance was less than 0.1% in favor of the user. It only seems like the users win a lot simply because it's very easy to win 1x, 2x, and even 5x. However, it is very rare to get any of the other combinations of symbols.  
+This script is designed to help with Raiding other channels.  After typing "!raid username" the script will post a link to the raid target as well as the message to copy and paste.  It will spam the link and message three more times.  Twenty seconds after typing "!raid username," your bot will automatically join the channel to raid (your bot never leaves your own channel though).  Once YOU type the raid message into the channel that you are raiding (using your main Twitch account, not your bots, obviously), your bot will silently begin listening in on the channel that you are raiding.  For the next 90 seconds, whoever types your raid message into that chat (or whatever text you specify to match), will be added to the "raider list." After the 90 seconds are over, your bot will automatically part the channel that you are raiding and begin paying everyone who raided with you a specified amount of channel currency.  Raiders will only receive the payout ONCE, regardless of how many times they paste the raid message.  A text file called "raid_history.txt" will be kept in your mIRC folder, it will keep a list of when you raided a channel, and who raided with you as well.  There are many other commands, for a complete list type !raidhelp.  
 
 ## Word Scramble  
 
@@ -205,29 +205,6 @@ Read the info in the script!  This is a simple **!hosts** command that will list
 [autohost.mrc](http://raw.githubusercontent.com/Blasman/mIRC-Twitch-Scripts/master/autohost.mrc)  
 Edit the variables and read the info at the beginning of the script before you load the script, and read the info in the script!  Read the commented sections in the script for info on available commands.  
 
-## Random User and Pay Active Users  
-
-[randuser.mrc](http://raw.githubusercontent.com/Blasman/mIRC-Twitch-Scripts/master/randuser.mrc)  
-This is a similar command to AnkhBot's $randuser, except it allows for more
-flexability when writing your own commands in mIRC.  Simply use $randuser in your
-mIRC commands to have the command pick a random ACTIVE user from chat that is still in the channel.  See the info in the script for more variations of using $randuser.    
-
-The other command is a !payactive command that is similar to AnkhBot's
-"!points add +viewers #" command, except that it will only give points to the users
-who have been active in the last X seconds (see below) *and* are still in your channel's viewerlist.  Simply type "!payactive [number of points]"  
-
-The default time for a user to be considered active is 1800 seconds (30 minutes).
-You can change the active time required from 1800 seconds by typing
-"!set activetime #" where # is the amount of time in seconds for a user to be
-considered active.  
-
-There is also an OPTIONAL feature where you can add a number at the end of "!payactive #" so that it will give users a warning that the payactive is coming. Example: "!payactive 100 60" will display a message saying that in one minute (60 seconds) everyone who has been chatting in the last X minutes (what you set the payactive time to) will receive 100 points.  
-
-## Raids  
-
-[raids.mrc](http://raw.githubusercontent.com/Blasman/mIRC-Twitch-Scripts/master/raids.mrc)  
-This script is designed to help with Raiding other channels.  After typing "!raid username" the script will post a link to the raid target as well as the message to copy and paste.  It will spam the link and message three more times.  Twenty seconds after typing "!raid username," your bot will automatically join the channel to raid (your bot never leaves your own channel though).  Once YOU type the raid message into the channel that you are raiding (using your main Twitch account, not your bots, obviously), your bot will silently begin listening in on the channel that you are raiding.  For the next 90 seconds, whoever types your raid message into that chat (or whatever text you specify to match), will be added to the "raider list." After the 90 seconds are over, your bot will automatically part the channel that you are raiding and begin paying everyone who raided with you a specified amount of channel currency.  Raiders will only receive the payout ONCE, regardless of how many times they paste the raid message.  A text file called "raid_history.txt" will be kept in your mIRC folder, it will keep a list of when you raided a channel, and who raided with you as well.  There are many other commands, for a complete list type !raidhelp.  
-
 ## !give Command  
 
 [give.mrc](http://raw.githubusercontent.com/Blasman/mIRC-Twitch-Scripts/master/give.mrc)  
@@ -278,3 +255,46 @@ Other scripts on this GitHub are:
 [syphon.mrc](http://raw.githubusercontent.com/Blasman/mIRC-Twitch-Scripts/master/syphon.mrc) - a points raffle where everyone puts points into a pot, and the winner gets all the points entered.  
 [nowhosting.mrc](http://raw.githubusercontent.com/Blasman/mIRC-Twitch-Scripts/master/nowhosting.mrc) - displays a message in chat when you host another channel.  
 [highlight.mrc](http://raw.githubusercontent.com/Blasman/mIRC-Twitch-Scripts/master/highlight.mrc) - use "!highlight message" to make notes of what/when to highlight something that happened during the stream. Saves to a file called "highlights.txt" in your mIRC folder.  
+
+## Old/Depreciated Scripts  
+
+### Classic Jackpot Machine  
+
+[jackpot.classic.mrc](http://raw.githubusercontent.com/Blasman/mIRC-Twitch-Scripts/master/jackpot.classic.mrc)  
+**It is highly recommended that you install [Jackpot Version 2](https://github.com/Blasman/mIRC-Twitch-Scripts/wiki/Script-Documentation#jackpot-version-21) instead of Classic Jackpot Machine, as Jackpot Version 2 is a much newer and superior version of the game. Do not use Classic Jackpot Machine in conjunction with Jackpot Version 2.**  
+
+Edit the variables and read the info at the beginning of the script before you load the script.  Otherwise, you will have to un-load and re-load the script for the changes to take effect.  
+
+This is a classic jackpot slot machine.  There are nine emotes, and if you get any three in a row, you win the jackpot.  The jackpot amount keeps going up with each attempt at winning the jackpot.  The odds of winning are 1 in 81.  
+
+**Command List:**  
+
+**!jackpot** ::: plays the game.  
+**!jackpot stats** ::: this will tell you some basic stats of the jackpot... the current jackpot, the last winner, how much the last winner won, the total number of winners, and the total payouts.  
+**!jackpot on** ::: Mod Only.  Turn the game on.  
+**!jackpot off** ::: Mod Only.  Turn the game off.  
+**!jackpot set #** ::: Mod Only.  Manually set the current jackpot to #.  
+**!jackpot reset** ::: Mod Only.  DELETE all jackpot statistics.  
+**!jackpot bet #** ::: Mod Only.  Change the amount of channel currency that is spent on each play of !jackpot.  
+**!jackpot cd #** ::: Mod Only.  Change the cooldown time for !jackpot.  
+**!jackpot newpot #** ::: Mod Only.  Change the amount of channel currency that new !jackpot's will be set to after someone wins.  
+**!jackpot emotes emote1 emote2 emote3 emote4 emote5 emote6 emote7 emote8 emote9** ::: Mod Only.  Set the nine emotes that !jackpot uses by adding them to this command.  
+
+### Classic Slot Machine  
+
+[slots.classic.mrc](http://raw.githubusercontent.com/Blasman/mIRC-Twitch-Scripts/master/slots.classic.mrc)  
+**It is highly recommended that you install [Slots Version 2](https://github.com/Blasman/mIRC-Twitch-Scripts/wiki/Script-Documentation#slots-version-20) instead of Classic Slot Machine, as Slots Version 2 is a much newer and superior version of the game. Do not use Classic Slot Machine in conjunction with Slots Version 2.**  
+
+Edit the variables and read the info at the beginning of the script before you load the script.  Otherwise, you will have to un-load and re-load the script for the changes to take effect.  
+
+This is a classic slot machine game for your channel.  
+
+**Command List:**  
+
+You may also type !slots instead of !slot, as they will both do the same.  
+**!slot #** ::: plays the game and bets # amount of points on the slot machine.  (example: **!slot 100**)  
+**!slot** ::: typed by itself will give info on how to play the game as well as the link for the payout info.  http://i.imgur.com/ch5vQZ2.png  
+**!slot on** ::: Mod Only.  Turn the game on.  
+**!slot off** ::: Mod Only.  Turn the game off.  
+
+It's also worth noting that I ran the script through a 1,000,000 times loop to get an idea of the overall odds of winning and losing. The variance was less than 0.1% in favor of the user. It only seems like the users win a lot simply because it's very easy to win 1x, 2x, and even 5x. However, it is very rare to get any of the other combinations of symbols.  
