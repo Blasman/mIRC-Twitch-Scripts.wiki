@@ -249,12 +249,13 @@ Once the first Level ID is activated using !nextid, a text file named mm_current
 
 Other scripts on this GitHub are:  
 [dice.mrc](http:///raw.githubusercontent.com/Blasman/mIRC-Twitch-Scripts/master/dice.mrc) - a !dice game, somewhat similar to Casino Roulette.  
-[katana.mrc](http://raw.githubusercontent.com/Blasman/mIRC-Twitch-Scripts/master/katana.mrc) - a game made for twitch.tv/A_Colder_Vision   
+[katana.mrc](http://raw.githubusercontent.com/Blasman/mIRC-Twitch-Scripts/master/katana.mrc) - a game created for twitch.tv/A_Colder_Vision   
 [predict.mrc](http://raw.githubusercontent.com/Blasman/mIRC-Twitch-Scripts/master/predict.mrc) - a script that I use for prediction games in my channel.  
-[queenulhu.duel.mrc](http://raw.githubusercontent.com/Blasman/mIRC-Twitch-Scripts/master/queenulhu.duel.mrc) - a game made for twitch.tv/queenulhu   
+[queenulhu.duel.mrc](http://raw.githubusercontent.com/Blasman/mIRC-Twitch-Scripts/master/queenulhu.duel.mrc) - a game created for twitch.tv/queenulhu   
 [syphon.mrc](http://raw.githubusercontent.com/Blasman/mIRC-Twitch-Scripts/master/syphon.mrc) - a points raffle where everyone puts points into a pot, and the winner gets all the points entered.  
 [nowhosting.mrc](http://raw.githubusercontent.com/Blasman/mIRC-Twitch-Scripts/master/nowhosting.mrc) - displays a message in chat when you host another channel.  
 [highlight.mrc](http://raw.githubusercontent.com/Blasman/mIRC-Twitch-Scripts/master/highlight.mrc) - use "!highlight message" to make notes of what/when to highlight something that happened during the stream. Saves to a file called "highlights.txt" in your mIRC folder.  
+[thaithyme.istream.mrc](http://raw.githubusercontent.com/Blasman/mIRC-Twitch-Scripts/master/thaithyme.istream.mrc) - A simple script created for the amazing twitch.tv/thaithyme . Everyone who is a streamer in a channel can let each other know and follow each other.  
 
 ## Old/Depreciated Scripts  
 
