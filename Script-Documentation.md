@@ -230,6 +230,7 @@ This is a basic "caster command" used when promoting other streamers in your cha
 ## !date Command  
 
 [followdate.mrc](http://raw.githubusercontent.com/Blasman/mIRC-Twitch-Scripts/master/followdate.mrc)  
+Also required: [DateXpander.mrc](http://raw.githubusercontent.com/Blasman/mIRC-Twitch-Scripts/master/DateXpander.mrc)  
 This is a !date command that will return how long and when a user first followed your Twitch channel.  
 - Mods may use !date by itself to get their own follow date, or they may use it with a users name after the !date command to get info of when another user followed the channel.  
 - Non-Mods may only use !date by itself to get their own follow date, and there is a one minute cooldown on the command.  
