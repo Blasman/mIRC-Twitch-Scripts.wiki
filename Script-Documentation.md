@@ -203,6 +203,25 @@ This is a two player Russian Roulette game.  Two players pass a gun with six cha
 **!rr accept** ::: When there is a player 1 waiting for a player 2, this command will join the game as player 2.  
 **!rrbet user #** ::: When betting is open, use this command to bet that either player will be the winner.  
 
+## !date Command  
+
+[followdate.mrc](http://raw.githubusercontent.com/Blasman/mIRC-Twitch-Scripts/master/followdate.mrc)  
+**Also required:** [DateXpander.mrc](http://raw.githubusercontent.com/Blasman/mIRC-Twitch-Scripts/master/DateXpander.mrc)  
+This is a !date command that will return how long and when a user first followed your Twitch channel.  
+- Mods may use !date by itself to get their own follow date, or they may use it with a users name after the !date command to get info of when another user followed the channel.  
+- Non-Mods may only use !date by itself to get their own follow date, and there is a one minute cooldown on the command.  
+- The command automatically removes any @ characters from the target's name.  
+
+The following are some example replies from the bot.  
+If the user has been following for LESS THAN ONE HOUR it will display MINUTES and SECONDS only:  
+User has been following this channel for 47 minutes, and 34 seconds since Jan 14 2016.  
+If the user has been following for BETWEEN ONE HOUR and ONE DAY it will display HOURS and MINUTES only:  
+User has been following this channel for 13 hours, and 21 minutes since Jan 13 2016.  
+If the user has been following for BETWEEN ONE DAY and ONE WEEK it will display DAYS and HOURS only:  
+User has been following this channel for 4 days, and 13 hours since Jan 10 2016.  
+If the user has been following for OVER A WEEK if will display YEARS, MONTHS, WEEKS, and DAYS only:  
+User has been following this channel for 1 year, 3 months, 1 week, and 4 days since Oct 3 2015.  
+
 ## !hosts Command  
 
 [hosts.mrc](http://raw.githubusercontent.com/Blasman/mIRC-Twitch-Scripts/master/hosts.mrc)  
@@ -225,15 +244,6 @@ This is a basic "caster command" used when promoting other streamers in your cha
 - You can use any of the following commands for shout outs (easy to figure out how to edit in the script as well): !caster !so !shoutout !follow !streamer !ally  
 - You may shout out multiple users using the command by adding the list of users after the command, separated by spaces (eg. !caster user1 user2 user3)  
 - The command checks the Twitch API to ensure that the name is a valid Twitch user, and retrieves the proper Twitch display name as well. If the user does not exist on Twitch, then either an error message will be displayed, or the name will be omitted from the list of users if shouting out multiple users.  
-- The command automatically removes any @ characters from the target's name.  
-
-## !date Command  
-
-[followdate.mrc](http://raw.githubusercontent.com/Blasman/mIRC-Twitch-Scripts/master/followdate.mrc)  
-Also required: [DateXpander.mrc](http://raw.githubusercontent.com/Blasman/mIRC-Twitch-Scripts/master/DateXpander.mrc)  
-This is a !date command that will return how long and when a user first followed your Twitch channel.  
-- Mods may use !date by itself to get their own follow date, or they may use it with a users name after the !date command to get info of when another user followed the channel.  
-- Non-Mods may only use !date by itself to get their own follow date, and there is a one minute cooldown on the command.  
 - The command automatically removes any @ characters from the target's name.  
 
 ## Mario Maker Level ID Script  
