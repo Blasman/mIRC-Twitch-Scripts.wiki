@@ -93,28 +93,56 @@ You may also type !slots instead of !slot, as they will both do the same.
 **!slot emotes emote1 emote2** ::: Mod Only.  Set the emotes that !slot uses by adding them to this command.  
 **!myslot** ::: Check your own individual !slot statistics. Mods may also use "!myslot username" to check another user. This command can be disabled in the context menu.  
 
-## !PayActive Command and Enhanced $randuser Function  
+## !PayActive Command  
 
 [payactive.mrc](http://raw.githubusercontent.com/Blasman/mIRC-Twitch-Scripts/master/payactive.mrc)  
 
 ![!PayActive Command Example 01](http://i.imgur.com/0xmTXjM.png)
 ![!PayActive Command Example 02](http://i.imgur.com/eyi2u37.png)  
 
-This script contains the !payactive command that is similar to AnkhBot's "!points add +viewers #" command, except that it will only give points to the users who have been ACTIVE in the last X seconds (see below) *and* are still in your channel's viewerlist. Just like with AnkhBot's "!points" command, users need to be an Editor in AnkhBot in order to be able to use this command.  
+This script contains the **!payactive** command that is similar to AnkhBot's "**!points add +viewers #**" command, except that it will only give points to the users who have been ACTIVE in the last X seconds (see below) and are still in your channel's viewerlist. Just like with AnkhBot's "**!points**" command, users need to be an Editor in AnkhBot in order to be able to use this command.  
 
-**Command List:**  
+**Basic Usage:**
 
 **!payactive # #** ::: Initiates a payactive. The first # is the amount of channel currency. The second # is OPTIONAL and will be a timer that lets users know that they have # seconds to speak up in chat before the payactive will happen. Example: "**!payactive 100**" will instantly payout 100 points to all active users. Whereas "**!payactive 100 60**" will display a message saying that in one minute (60 seconds) everyone who has been chatting in the last X minutes (what you set the payactive time to) will receive 100 points.  
 
-**!payauto # # # #** ::: This will set up AUTOMATIC !payactives. **!payauto [AMOUNT of currency] [TIMER OF !payactive] [HOW OFTEN the !payactive] [OPTIONAL: HOW MANY TIMES to keep repeating the !payactive]**. Example: "**!payauto 100 60 300**" will perform an automatic "**!payactive 100 60**" every 300 seconds until manually stopped. "**!payauto 100 60 300 5**" will also perform a "**!payactive 100 60**" every 300 seconds, but will stop after 5 times.  
+**!payactivex # #** ::: Similar to **!payactive**, except that users will need to speak within the X amount of seconds specified as the second number. Therefore, both numbers are required.
 
-**!payauto off** ::: Disable an active !payauto.  
+Example: “**!payactivex 100 120**” will pay out 100 points to all users who have been active within the 120 seconds after the command is activated.
 
-**!paylimit #** ::: Sets the MAX LIMIT for the !payactive amount of currency. This is useful for mods that may accidentally forget to add a space between the amount of currency and the timer. Example: Accidentally typing "**!payactive 100600**" instead of "**!payactive 100 600**" The default is set to 1000000. Type **!paylimit** without a number to check the current limit.  
+**!payauto # # # #** ::: This will set up AUTOMATIC **!payactive**’s. You may also use “**!payautox**” to have automatic **!payactivex**’s instead of **!payactive’s**.
 
-**!set activetime #** ::: Change the amount of time (in seconds) for a user to be considered ACTIVE in chat. The default is set to 900 seconds (15 minutes). If a user has said anything in chat in the last # seconds when the payactive happens, they will receive the channel currency.  
+**!payauto [AMOUNT of currency] [TIMER OF !payactive] [HOW OFTEN the !payactive] [OPTIONAL: HOW MANY TIMES to keep repeating the !payactive]**
 
-This script also contains a function similar to AnkhBot's $randuser, except that it allows for more flexability when writing your own commands in mIRC. Simply use $randuser in your mIRC commands to have the command pick a random ACTIVE user from chat that is still in the channel. It can also omit the user triggering the command and/or the streamer as a random target. Read the info in the script for more variations of using $randuser.  
+Example: "**!payauto 100 60 300**" will perform an automatic "**!payactive 100 60**" every 300 seconds until manually stopped. Whereas "**!payauto 100 60 300 5**" will also perform a "**!payactive 100 60**" every 300 seconds, but will stop after 5 times. 
+
+You may type **!payauto** by itself. If a **!payauto** is active, it will display information on the current **!payauto**. If no **!payauto** is active, it will display information on how to properly use the **!payauto** command.
+
+**!payauto off** ::: Disable an active **!payauto** or **!payautox**.
+
+**!paylimit #** ::: Sets the MAX LIMIT for the **!payactive** amount of currency. This is useful for mods that may accidentally forget to add a space between the amount of currency and the timer. Example: Accidentally typing "**!payactive 100600**" instead of "**!payactive 100 600**" The default is set to 1000000. Type **!paylimit** without a number to check the current limit.
+
+**!set activetime #** ::: Change the amount of time (in seconds) for a user to be considered ACTIVE in chat. The default is set to 900 seconds (15 minutes). If a user has said anything in chat in the last # seconds when the payactive happens, they will receive the channel currency.
+
+__**Advanced Usage:**__
+
+You may use time units for easier usage of **!payactive/!payactivex**’s and **!payauto/!payautox**’s.
+
+Example: “**!payactive 100 5m**” is the same as **!payactive 100 300**
+
+You may set “ranges” for any of the numbers in the payactive and payauto commands.
+
+Example: “**!payactive 100-200 5m-10m**” will perform a **!payactive** that is a random number between 100-200 and a random time between 300 and 600 seconds.
+
+Example: “**!payauto 100 5m 1h-1.5h**” will perform an automatic “**!payactive 100 5m**” every 60 to 90 minutes (a random time between 3600 and 5400 seconds).
+
+__**Notes:**__
+
+Only one type of **!payauto** can be activated at a time. Activating a **!payauto** or **!payautox** while one is active will overwrite the previous one. **!payauto** and **!payautox** share this rule together (only one can be active at a time).
+
+Only one **!payactive** can be activated at a time. If a **!payactive** is activated while one is waiting for the timer to finish, the previous **!payactive** will be overwritten. **!payactivex** shares this same rule independently of **!payactive**. Therefore, you can have a **!payactive** and **!payactivex** active at the same time.
+
+You may still perform **!payactive/!payactivex** commands while a **!payauto** or **!payautox** is active. They will not overwrite each other.
 
 ## Raids  
 
