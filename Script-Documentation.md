@@ -44,7 +44,8 @@ This is a new and much improved version of Jackpot Classic. You will be asked to
 
 ## Slots Version 2.0  
 
-[slots.v2.mrc](http://raw.githubusercontent.com/Blasman/mIRC-Twitch-Scripts/master/slots.v2.mrc)  
+[slots.50x.v2.mrc](http://raw.githubusercontent.com/Blasman/mIRC-Twitch-Scripts/master/slots.v2.mrc) **50x Version**  
+[slots.10x.v2.mrc](http://raw.githubusercontent.com/Blasman/mIRC-Twitch-Scripts/master/slots.v2.mrc) **10x Version**  
 Do not use in conjunction with Slot Machine Classic.  
 
 **IMPORTANT: Please be sure that you are using the LATEST BlasBot.mrc file from this GitHub, otherwise this game may not work.**  
@@ -53,7 +54,7 @@ Do not use in conjunction with Slot Machine Classic.
 
 This is a new and much improved version of Slot Machine Classic, although the reels and payouts are much different. You will be asked to enter most information in input boxes when you first load the script.  You can right click your status or channel window in mIRC and select the "!Slot" context menu that appears and easily view and set the following: enable/disable !slot, emotes used, cost to play, user cooldown, house edge/odds of winning, all reels speeds, WHISPER mode, lever pull message, and slot lose message.  
 
-**Game Details:**  
+**Game Details (for 50x Version):**  
 
 The game requires you to specify seven emotes to be used. The user needs to match three emotes to win. The seven emotes are worth 1x, 2x, 3x, 5x, 10x, 25x, and 50x the users bet. The lower the payout multiplier, the higher the odds of receiving that multiplier during any given winning game.  
 
@@ -63,9 +64,13 @@ If the value is set to "-45.624" then the user will win TWICE as much in the lon
 If the value is set to "-4.5624" then the user will win 10% more in the long term. For every 10 points wagered, they will win 11 points back. This is because they will be getting a winning spin 10% more often, 34.46% of the time instead of 31.33% of the time.  
 If the value is set to "50" then the user will DOUBLE their losses. They will win 1 point for every 2 points wagered. This is because they will be getting a winning spin half as often, 15.67% of the time instead of 31.33% of the time.  
 
+**Game Details (for 10x Version):**  
+
+Similar to the 50x version, except that there are no 50x and 25x payout options. Therefor, the odds of a winning outcome in general are increased.  
+
 **More technical details:**  
 
-With a "houseedge" of 0, the following are the odds of the outcome on any given slot game:  
+**50x Version**: With a "houseedge" of 0, the following are the odds of the outcome on any given slot game:  
 lose = 68.67%  
 1x  = 14.286%  
 2x  =  7.143%  
@@ -74,6 +79,14 @@ lose = 68.67%
 10x =  1.429%  
 25x =  0.571%  
 50x =  0.286%  
+
+**10x Version**: With a "houseedge" of 0, the following are the odds of the outcome on any given slot game:  
+lose = 57.333%  
+1x  = 20%  
+2x  = 10%  
+3x  = 6.667%  
+5x  = 4%  
+10x = 2%  
 
 I also have some basic FFZ emotes that may be used for the Slot Machine at http://www.frankerfacez.com/emoticons/user/blasman13 if desired. Note that these will not display correctly if using the WHISPER mode.  
 
