@@ -44,8 +44,8 @@ This is a new and much improved version of Jackpot Classic. You will be asked to
 
 ## Slots Version 2.0  
 
-[slots.50x.v2.mrc](http://raw.githubusercontent.com/Blasman/mIRC-Twitch-Scripts/master/slots.v2.mrc) **50x Version**  
-[slots.10x.v2.mrc](http://raw.githubusercontent.com/Blasman/mIRC-Twitch-Scripts/master/slots.v2.mrc) **10x Version**  
+[slots.50x.v2.mrc](http://raw.githubusercontent.com/Blasman/mIRC-Twitch-Scripts/master/slots.50x.v2.mrc) **50x Version**  
+[slots.10x.v2.mrc](http://raw.githubusercontent.com/Blasman/mIRC-Twitch-Scripts/master/slots.10x.v2.mrc) **10x Version**  
 Do not use in conjunction with Slot Machine Classic.  
 
 **IMPORTANT: Please be sure that you are using the LATEST BlasBot.mrc file from this GitHub, otherwise this game may not work.**  
