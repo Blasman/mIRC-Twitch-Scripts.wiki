@@ -8,11 +8,11 @@ Required script for most of the other scripts to work.  You will have to input s
 [jackpot.v2.mrc](http://raw.githubusercontent.com/Blasman/mIRC-Twitch-Scripts/master/jackpot.v2.mrc)  
 Do not use in conjunction with Jackpot Classic.  
 
-**IMPORTANT: Version 2.1 requires the updated BlasBot.mrc file. So please update your BlasBot.mrc before installing the new version of Jackpot!**  
+**IMPORTANT: Version 2.1 requires the updated BlasBot.mrc file (at least version 1.0.0.5). So please update your BlasBot.mrc before installing OR updating the new version of Jackpot!**  
 
 ![!Jackpot Command Example](http://i.imgur.com/J9ADd0S.png)  
 
-This is a new and much improved version of Jackpot Classic. You will be asked to enter all needed information in input boxes when you first load the script. You may use as many emotes as you want (at least two, obviously) for the reels. You may set the odds of winning the jackpot to any percentage that you want, regardless of the number of emotes used. You can now right click your status or channel window in mIRC and select the "!JackPot" context menu that appears and easily view and set the following: enable/disable !jackpot, emotes used, cost to play, user cooldown, new pot amount, odds of winning, current pot, all reels speeds, WHISPER mode, lever pull message, and jackpot lose message.  
+This is a new and much improved version of Jackpot Classic. You will be asked to enter all needed information in input boxes when you first load the script. You may use as many emotes as you want (at least two, obviously) for the reels. You may set the odds of winning the jackpot to any percentage that you want, regardless of the number of emotes used. You can now right click your status or channel window in mIRC and select the "!JackPot" context menu that appears and easily view and set the following: enable/disable !jackpot, emotes used, cost to play, user cooldown, new pot amount, odds of winning, current pot, all reels speeds, WHISPER mode, lever pull message, jackpot lose message, and optional **winning sound effect**.  
 
 **What's added/different in Version 2.1 from Version 2.0:**  
 
@@ -165,7 +165,13 @@ You may still perform **!payactive/!payactivex** commands while a **!payauto** o
 ![Raids Script Example](http://i.imgur.com/dMlGwbw.png)
 ![Raids Script Example](http://i.imgur.com/H6yudLV.png)  
 
-This script is designed to help with Raiding other channels. After typing "!raid username" the script will post a link to the raid target as well as the message to copy and paste. Twenty seconds after typing "!raid username," your bot will automatically join the channel to raid (your bot never leaves your own channel though). Once YOU type the raid message into the channel that you are raiding (using your main Twitch account, not your bots, obviously), your bot will silently begin listening in on the channel that you are raiding. For the next 90 seconds, whoever types your raid message into that chat (or whatever text you specify to match), will be added to the "raider list." After the 90 seconds are over, your bot will automatically part the channel that you are raiding and begin paying everyone who raided with you a specified amount of channel currency. Raiders will only receive the payout ONCE, regardless of how many times they paste the raid message. A text file called "raid_history.txt" will be kept in your mIRC folder, it will keep a list of when you raided a channel, and who raided with you as well. There are many other commands, for a complete list type !raidhelp.  
+This script is designed to help with Raiding other channels. After typing "!raid username" the script will post a link to the raid target as well as the message to copy and paste. Five seconds after typing "!raid username," your bot will automatically join the channel to raid (your bot never leaves your own channel though). Once YOU type the raid message into the channel that you are raiding (using your main Twitch account, not your bots, obviously), your bot will silently begin listening in on the channel that you are raiding. For the next 90 seconds, whoever types your raid message into that chat (or whatever text you specify to match), will be added to the "raider list." After the 90 seconds are over, your bot will automatically part the channel that you are raiding and begin paying everyone who raided with you a specified amount of channel currency. Raiders will only receive the payout ONCE, regardless of how many times they paste the raid message. A text file called "raid_history.txt" will be kept in your mIRC folder, it will keep a list of when you raided a channel, and who raided with you as well. There are many other commands, **for a complete list of commands type !raidhelp in your channel**.  
+
+**Update (Feb 12, 2017):**  
+
+Added a **!topraiders** command that will list the top 10 users who have raided with you. Type **!raidtopcmd** in channel to enable it.  
+Added a **!raidforce [user]** command that will FORCE a raid on a specific user. This is to bypass Twitch API checks to see if the user is valid and that the user is currently live before allowing a raid with the standard **!raid [user]** command.  
+**Current raids.mrc script requires the latest version of BlasBot.mrc! Be sure that your BlasBot.mrc is version 1.0.0.5 or higher!**  
 
 ## Word Scramble  
 
