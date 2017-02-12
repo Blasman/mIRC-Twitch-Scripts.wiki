@@ -14,6 +14,8 @@ Do not use in conjunction with Jackpot Classic.
 
 This is a new and much improved version of Jackpot Classic. You will be asked to enter all needed information in input boxes when you first load the script. You may use as many emotes as you want (at least two, obviously) for the reels. You may set the odds of winning the jackpot to any percentage that you want, regardless of the number of emotes used. You can now right click your status or channel window in mIRC and select the "!JackPot" context menu that appears and easily view and set the following: enable/disable !jackpot, emotes used, cost to play, user cooldown, new pot amount, odds of winning, current pot, all reels speeds, WHISPER mode, lever pull message, jackpot lose message, and optional **winning sound effect**.  
 
+Note: in order to actually HEAR the sound effect that you have set for a jackpot win, please make sure that sounds are enabled in mIRC (ALT-O > Sounds). I recommend disabling the sounds for EVERYTHING else (uncheck everything and change all the "On Event's" to "no sound").  
+
 **What's added/different in Version 2.1 from Version 2.0:**  
 
 **Queue System:** The !jackpot is now QUEUED when multiple users try to activate it at the same time. No more waiting for the last person to finish before you are able to type !jackpot to play.  
