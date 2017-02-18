@@ -175,6 +175,63 @@ Added a **!topraiders** command that will list the top 10 users who have raided 
 Added a **!raidforce [user]** command that will FORCE a raid on a specific user. This is to bypass Twitch API checks to see if the user is valid and that the user is currently live before allowing a raid with the standard **!raid [user]** command.  
 **Current raids.mrc script requires the latest version of BlasBot.mrc! Be sure that your BlasBot.mrc is version 1.0.0.5 or higher!**  
 
+## Advanced AutoHost Version 2  
+
+[autohost.mrc](http://raw.githubusercontent.com/Blasman/mIRC-Twitch-Scripts/master/autohost.mrc) BETA  
+
+![Autohost Script Example](http://i.imgur.com/jsRN8Us.png)
+
+__**General Info**__    
+
+This script is designed for power users who want more advanced features out of their autohosting programs and/or are not pleased with the lack of customization with Twitch.TV's built in autohost feature. This script is not designed for users who "just want a simple autohost program." This script is a "stand-alone" script that only requires SReject's JSONForMirc.mrc script from the Required Scripts section of the GitHub. However, if you wish to be able to also whisper the autohost commands to your bot (in addition to already being able to type them in chat) then you will also want the mTwitch.Core.mrc script as well.    
+
+Upon loading the script in mIRC, you will be greeted with a welcome message with a brief explaination of how the autohost script works. You will be asked a series of questions to help ease the setup process. The default recommended values will already be filled out in the input boxes for you. After the setup process is complete, you will want to edit the autohost.txt file in your mIRC directory to add the names of the channels that you want to host. **You can edit the autohost.txt file in your default text editor by right clicking on your mIRC status or channel window and selecting the 'Autohost' context menu. You can also change any of the options that you configured during the setup process by accessing this menu as well.**    
+
+__**Multi-Tier**__    
+
+One of the main features of this script is its "multi tier" based autohosting system. Each line in your autohost.txt file is considered a separate "tier." All channels on line 1 are tier 1, all channels on line 2 are tier 2, etc. The higher the tier that a channel is on, the more priority that it is given when the autohost script is ran and begins searching for a host.    
+
+If the autohost is enabled, it will search for a new host in 5 minute intervals (configurable). With the **default script settings**, the following are some possible scenerios:    
+
+* A tier 1 channel is currently being hosted. When the script begins its search for a new host, it will simply stop searching. Tier 1 hosts will remain hosted until they either go offline or you manually unhost them with /unhost or !nexthost.    
+
+* A tier 2 channel is currently being hosted. When the script begins its search for a new host, if a tier 1 channel is currently live **and** the current host has been hosted for a minimum amount of time specified during setup (default is one hour), **then** the current host will switch to the first live tier 1 channel that it finds. If no live tier 1 channel is found, the host remains on the tier 2 channel and does not search any further until the next search interval or the current host goes offline.    
+
+* A tier 3 channel is currently being hosted. When the script begins its search for a new host, if a tier 1 channel is currently live **and** the current host has been hosted for a minimum amount of time specified during setup (default is one hour), **then** the current host will begin searching for live tier 1 channel to host. If a tier 1 channel is live, then the current host will switch to the first live tier 1 channel that it finds. If no tier 1 channels are live, then the script will begin searching for a tier 2 channel to host. If a tier 2 channel is live, then the current host will switch to the first live tier 2 channel that it finds. If no tier 2 channels are live, then the host remains on the tier 3 channel and does not search any further until the next search interval or the current host goes offline.    
+
+* And so on...    
+
+__**Features / Options**__    
+
+**Display message in chat:** Possible settings are ON or OFF. Default is ON. Display a message in chat whenever you begin a host on a channel, whether or not the autohost is running.  
+Example: **BlasBot: We are now hosting Blasman13 who is playing Watch Dogs for 69 viewers. Uptime: 4hrs 20mins. You can visit them at twitch.tv/Blasman13**    
+
+**Randomize channels in each tier:** Possible settings are ON or OFF. Default is OFF. When the autohost begins to search a tier for a new host, it will search in the order that you place the channels on that line in autohost.txt. If desired, you can enable this option to randomize the order of the names on each tier.    
+
+**Minimum time passed before rehosting a channel:** Configurable. Default is 8 hours. This setting will prevent the autohost script from rehosting the same channel if it has recently been hosted. It will not host the same channel again until the amount of time passed since you last began a host on that channel is longer than this setting.    
+
+**Minimum time to host a channel for each tier:** Configurable per tier. Default is 1 hour. The autohost script will not switch to a new host until the current hosted channel has been hosted for at least the length of time specified for this setting.    
+
+**How often to look for a new host:** Configurable. Default/recommended is every 5 minutes. When the autohost is active, this is how often that it will search for a new host.    
+
+**Grace period when host goes offline:** Configurable. Default is 5 minutes. When the current host goes offline and the autohost is active, it will wait for X amount of time before doing anything. Once this amount of time has passed, it will check to see if that channel has come back online. If the channel is back online, then this will rehost that channel. If the channel is still offline, then the search for a new host will begin. This is useful in the event that a channel is having technical difficulties and has temporarily gone offline, for example.    
+
+**Performing /unhost to disable Autohost:** Possible settings are ON or OFF. Default is OFF. If you would like the /unhost command to also disable the autohost if it is active, then enable this setting.    
+
+**Channel mods to have access to autohost commands:** Possible settings are ON or OFF. Default is OFF. If you would like your channel mods to have access to the autohost commands, then enable this setting.    
+
+**Default temporary tier for current host when enabling autohost:** Configurable. Default is tier 1. If you are already hosting a channel when you first enable the autohost function, it needs to be specified a temporary tier so that the autohost script knows what to do when it begins searching for a replacement host. If the channel is currently in the autohost.txt, it can either be set to a different tier then if it is not found in the file, or it can be set to it's actual tier in the autohost.txt file. Read the setup questions in the script for detailed info.    
+
+**Force search for new host on any tier after X amount of time:** Configurable. Default/recommended is OFF. When the autohost begins searching for a new host and you have been hosting a channel for X amount of time, then this setting will FORCE a search for a new host. This effects all tiers, including tier 1. As always, the search for a new host will begin from tier 1.    
+
+__**Commands**__    
+
+You may type these commands in your channel. If you have the mTwitch.Core script loaded (or another script to enable whispers), you can also whisper these commands to your bot to have them done silently.    
+
+**!autohost on** and **!autohost off** ::: Enable or disable the autohost.    
+**!nexthost** ::: Begin searching for a live channel to replace the current host. If ANY channels are live in your autohost.txt file, it will replace the current host with the first channel found (as always, beginning from tier 1). If NO live channels are found in autohost.txt, then the host will stay on the current channel.    
+**!settier X** ::: Set a temporary tier for the current hosted channel.    
+
 ## Word Scramble  
 
 [scramble.mrc](http://raw.githubusercontent.com/Blasman/mIRC-Twitch-Scripts/master/scramble.mrc)  
@@ -276,11 +333,6 @@ User has been following this channel for 1 year, 3 months, 1 week, and 4 days si
 [hosts.mrc](http://raw.githubusercontent.com/Blasman/mIRC-Twitch-Scripts/master/hosts.mrc)  
 Read the info in the script!  This is a simple **!hosts** command that will list everyone who is currently hosting your channel, in alphabetical order.  
 
-## Advanced AutoHost  
-
-[autohost.mrc](http://raw.githubusercontent.com/Blasman/mIRC-Twitch-Scripts/master/autohost.mrc)  
-Edit the variables and read the info at the beginning of the script before you load the script, and read the info in the script!  Read the commented sections in the script for info on available commands.  
-
 ## !give Command  
 
 [give.mrc](http://raw.githubusercontent.com/Blasman/mIRC-Twitch-Scripts/master/give.mrc)  
@@ -366,4 +418,10 @@ You may also type !slots instead of !slot, as they will both do the same.
 **!slot on** ::: Mod Only.  Turn the game on.  
 **!slot off** ::: Mod Only.  Turn the game off.  
 
-It's also worth noting that I ran the script through a 1,000,000 times loop to get an idea of the overall odds of winning and losing. The variance was less than 0.1% in favor of the user. It only seems like the users win a lot simply because it's very easy to win 1x, 2x, and even 5x. However, it is very rare to get any of the other combinations of symbols.  
+It's also worth noting that I ran the script through a 1,000,000 times loop to get an idea of the overall odds of winning and losing. The variance was less than 0.1% in favor of the user. It only seems like the users win a lot simply because it's very easy to win 1x, 2x, and even 5x. However, it is very rare to get any of the other combinations of symbols.    
+
+### Advanced AutoHost  
+
+[autohost_old.mrc](http://raw.githubusercontent.com/Blasman/mIRC-Twitch-Scripts/master/autohost_old.mrc)  
+**It is highly recommended that you install [Advanced Autohost Version 2](https://github.com/Blasman/mIRC-Twitch-Scripts/wiki/Script-Documentation/_edit#advanced-autohost-version-2) instead of this one, as Autohost Version 2 is a much newer and superior version of the script. Do not use Version 1 in conjunction with Version 2.**  
+Edit the variables and read the info at the beginning of the script before you load the script, and read the info in the script!  Read the commented sections in the script for info on available commands.  
