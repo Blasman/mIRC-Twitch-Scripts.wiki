@@ -23,15 +23,20 @@ Note: in order to actually HEAR the sound effect that you have set for a jackpot
 **More Customization:** Added even more options to the context menu that allow you to easily customize the speeds for each reel, as well as the messages that the bot uses for the "pull message" and when a user loses the !jackpot.  
 **Stats Tracking:** The !jackpot now keeps track of all users number of games played, how much channel currency they have spent, and their total winnings. The command is !myjackpot and may be disabled in the context menu if desired.  
 
-![Jackpot Version 2 Context Menu](http://i.imgur.com/KU30MG7.png)
-![Jackpot Version 2 Context Menu](http://i.imgur.com/JU5Fxo5.png)
-![Jackpot Version 2 Context Menu](http://i.imgur.com/BMlYlCZ.png)
+![Jackpot Version 2 Context Menu](http://i.imgur.com/lNEll5s.png)
+![Jackpot Version 2 Context Menu](http://i.imgur.com/QxUnQo6.png)
+![Jackpot Version 2 Context Menu](http://i.imgur.com/Latyngl.png)
+![Jackpot Version 2 Context Menu](http://i.imgur.com/p0pdRDG.png)
+![Jackpot Version 2 Context Menu](http://i.imgur.com/5D1um9S.png)
 
 **Command List:**  
 
 **!jackpot** ::: plays the game.  
 **!jackpot stats** ::: this will tell you some basic stats of the jackpot... the current jackpot, the last winner, how much the last winner won, the total number of winners, and the total payouts.  
 **!jackpot record** ::: this will tell you who won the largest !jackpot ever and how much it was for.  
+**!jackpot addicts** ::: this will tell you who has played the !jackpot the most.  
+**!jackpot winners** ::: this will tell you who has won the most on !jackpot.  
+**!jackpot netwinners** ::: this will tell you who has won the most NET winnings on !jackpot.  
 **!jackpot on** ::: Mod Only.  Turn the game on.  
 **!jackpot off** ::: Mod Only.  Turn the game off.  
 **!jackpot set #** ::: Mod Only.  Manually set the current jackpot to #.  
