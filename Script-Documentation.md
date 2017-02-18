@@ -428,5 +428,5 @@ It's also worth noting that I ran the script through a 1,000,000 times loop to g
 ### Advanced AutoHost  
 
 [autohost_old.mrc](http://raw.githubusercontent.com/Blasman/mIRC-Twitch-Scripts/master/autohost_old.mrc)  
-**It is highly recommended that you install [Advanced Autohost Version 2](https://github.com/Blasman/mIRC-Twitch-Scripts/wiki/Script-Documentation/_edit#advanced-autohost-version-2) instead of this one, as Autohost Version 2 is a much newer and superior version of the script. Do not use Version 1 in conjunction with Version 2.**  
+**It is highly recommended that you install [Advanced Autohost Version 2](https://github.com/Blasman/mIRC-Twitch-Scripts/wiki/Script-Documentation#advanced-autohost-version-2) instead of this one, as Autohost Version 2 is a much newer and superior version of the script. Do not use Version 1 in conjunction with Version 2.**  
 Edit the variables and read the info at the beginning of the script before you load the script, and read the info in the script!  Read the commented sections in the script for info on available commands.  
