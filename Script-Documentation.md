@@ -237,6 +237,10 @@ You may type these commands in your channel. If you have the mTwitch.Core script
 **!nexthost** ::: Begin searching for a live channel to replace the current host. If ANY channels are live in your autohost.txt file, it will replace the current host with the first channel found (as always, beginning from tier 1). If NO live channels are found in autohost.txt, then the host will stay on the current channel.    
 **!settier X** ::: Set a temporary tier for the current hosted channel.    
 
+__**Other Info**__    
+
+If you are choosing to not use mTwitch.Core.mrc, you will need to make sure that you are requesting capabilities from the Twitch server in one of your other mIRC scripts. If you are not, you can simply UNCOMMENT (delete the ; character) from line 10 in the autohost.mrc script.    
+
 ## Word Scramble  
 
 [scramble.mrc](http://raw.githubusercontent.com/Blasman/mIRC-Twitch-Scripts/master/scramble.mrc)  
