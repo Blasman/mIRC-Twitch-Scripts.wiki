@@ -385,6 +385,7 @@ Other scripts on this GitHub are:
 [nowhosting.mrc](http://raw.githubusercontent.com/Blasman/mIRC-Twitch-Scripts/master/nowhosting.mrc) - displays a message in chat when you host another channel.  
 [highlight.mrc](http://raw.githubusercontent.com/Blasman/mIRC-Twitch-Scripts/master/highlight.mrc) - use "!highlight message" to make notes of what/when to highlight something that happened during the stream. Saves to a file called "highlights.txt" in your mIRC folder.  
 [thaithyme.istream.mrc](http://raw.githubusercontent.com/Blasman/mIRC-Twitch-Scripts/master/thaithyme.istream.mrc) - A simple script created for the amazing twitch.tv/thaithyme . Everyone who is a streamer in a channel can let each other know and follow each other.  
+[now_playing.mrc](http://raw.githubusercontent.com/Blasman/mIRC-Twitch-Scripts/master/now_playing.mrc) - A simple "now playing" script that will post a message in your channel chat of the current song being played whenever a new song begins playing on stream.  
 
 ## Old/Depreciated Scripts  
 
