@@ -1,7 +1,27 @@
 ## Required Scripts  
 
 [BlasBot.mrc](http://raw.githubusercontent.com/Blasman/mIRC-Twitch-Scripts/master/BlasBot.mrc)  
-Required script for most of the other scripts to work.  You will have to input some info upon loading the script.  If you change any of this info or enter it incorrectly, please read the info in the script on how to reset it.  Other required scripts can be found in the [README.md](https://github.com/Blasman/mIRC-Twitch-Scripts/blob/master/README.md)  instructions.  This script also contains the "!games on" and "!games off" commands to enable and disable any of the other games scripts on this GitHub that you have loaded in mIRC.  
+Required script for most of the other scripts to work. You will have to input some info upon loading the script. If you change any of this info or enter it incorrectly, please read the info in the script on how to reset it. Other required scripts can be found in the [README.md](https://github.com/Blasman/mIRC-Twitch-Scripts/blob/master/README.md) instructions. This script also contains the "!games on" and "!games off" commands to enable and disable any of the other games scripts on this GitHub that you have loaded in mIRC.  
+
+## Jump to Script Sections:
+
+[**!jackpot** - Jackpot Version 2.1 game](https://github.com/Blasman/mIRC-Twitch-Scripts/wiki/Script-Documentation#jackpot-version-21)  
+[**!slot** - Slots Version 2.0 game](https://github.com/Blasman/mIRC-Twitch-Scripts/wiki/Script-Documentation#slots-version-20)  
+[**!payactive** - PayActive Command](https://github.com/Blasman/mIRC-Twitch-Scripts/wiki/Script-Documentation#payactive-command)  
+[**!raid** - Raid Companion](https://github.com/Blasman/mIRC-Twitch-Scripts/wiki/Script-Documentation#raids)  
+[**!autohost** - Advanced Autohost Version 2](https://github.com/Blasman/mIRC-Twitch-Scripts/wiki/Script-Documentation#advanced-autohost-version-2)  
+[**!scram** - Word Scramble game](https://github.com/Blasman/mIRC-Twitch-Scripts/wiki/Script-Documentation#word-scramble)  
+[**!rps** - Rock Paper Scissors game](https://github.com/Blasman/mIRC-Twitch-Scripts/wiki/Script-Documentation#rock-paper-scissors)  
+[**!rbet** - Casino Roulette game](https://github.com/Blasman/mIRC-Twitch-Scripts/wiki/Script-Documentation#casino-roulette)  
+[**!blackjack** - Blackjack game](https://github.com/Blasman/mIRC-Twitch-Scripts/wiki/Script-Documentation#blackjack)  
+[**!rr** - Russian Roulette game](https://github.com/Blasman/mIRC-Twitch-Scripts/wiki/Script-Documentation#russian-roulette)  
+[**!date** - Twitch Followdate command](https://github.com/Blasman/mIRC-Twitch-Scripts/wiki/Script-Documentation#date-command)  
+[**!hosts** - List all channels hosting](https://github.com/Blasman/mIRC-Twitch-Scripts/wiki/Script-Documentation#hosts-command)  
+[**!give** - Give channel currency command](https://github.com/Blasman/mIRC-Twitch-Scripts/wiki/Script-Documentation#give-command)  
+[**!shoutout** - Shoutout command](https://github.com/Blasman/mIRC-Twitch-Scripts/wiki/Script-Documentation#shoutout-command)  
+[**!mm** - Mario Maker Level ID script](https://github.com/Blasman/mIRC-Twitch-Scripts/wiki/Script-Documentation#mario-maker-level-id-script)  
+[**Everything Else**](https://github.com/Blasman/mIRC-Twitch-Scripts/wiki/Script-Documentation#undocumented-scripts)    
+
 
 ## Jackpot Version 2.1  
 
@@ -362,7 +382,7 @@ This is a basic "caster command" used when promoting other streamers in your cha
 ## Mario Maker Level ID Script  
 
 [mario.maker.mrc](http://raw.githubusercontent.com/Blasman/mIRC-Twitch-Scripts/master/mario.maker.mrc)  
-This is a Mario Maker Level ID submission script. Users may submit Level ID's into a queue to be played by the streamer.  
+This is a Mario Maker Level ID submission script. Users may submit Level ID's into a queue to be played by the streamer. This script was written a long time ago and there are other better ways to integrate a form of viewer level ID submission into your stream. Nonetheless, this is here.  
 
 **!mm [on/off]** ::: Mod Only. Set the script as active and inactive.  
 **!mm cost #** ::: Mod Only. Set an optional currency cost for users to submit Level ID's. Default is 0.  
