@@ -231,11 +231,14 @@ Example: **BlasBot: We are now hosting Blasman13 who is playing Watch Dogs for 6
 
 __**Commands**__    
 
-You may type these commands in your channel. If you have the mTwitch.Core script loaded (or another script to enable whispers), you can also whisper these commands to your bot to have them done silently.    
+You may type these commands in your channel. If you have the mTwitch.Core script loaded (or another script to enable whispers), you can also whisper these commands to your bot to have your bot reply back to you via whisper with a response.
 
 **!autohost on** and **!autohost off** ::: Enable or disable the autohost.    
 **!nexthost** ::: Begin searching for a live channel to replace the current host. If ANY channels are live in your autohost.txt file, it will replace the current host with the first channel found (as always, beginning from tier 1). If NO live channels are found in autohost.txt, then the host will stay on the current channel.    
 **!settier X** ::: Set a temporary tier for the current hosted channel.    
+**!hostinfo** ::: Get info on the current host.    
+
+![Hostinfo Example](http://i.imgur.com/l1ORXtX.png)    
 
 __**Other Info**__    
 
