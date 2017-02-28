@@ -9,6 +9,7 @@ Required script for most of the other scripts to work. You will have to input so
 [**!slot** - Slots Version 2.0 game](https://github.com/Blasman/mIRC-Twitch-Scripts/wiki/Script-Documentation#slots-version-20)  
 [**!payactive** - PayActive Command](https://github.com/Blasman/mIRC-Twitch-Scripts/wiki/Script-Documentation#payactive-command)  
 [**!raid** - Raid Companion](https://github.com/Blasman/mIRC-Twitch-Scripts/wiki/Script-Documentation#raids)  
+[**!jackbox** - Jackbox Party Pack Helper](https://github.com/Blasman/mIRC-Twitch-Scripts/wiki/Script-Documentation#jackbox-party-pack-helper)  
 [**!autohost** - Advanced Autohost Version 2](https://github.com/Blasman/mIRC-Twitch-Scripts/wiki/Script-Documentation#advanced-autohost-version-2)  
 [**!scram** - Word Scramble game](https://github.com/Blasman/mIRC-Twitch-Scripts/wiki/Script-Documentation#word-scramble)  
 [**!rps** - Rock Paper Scissors game](https://github.com/Blasman/mIRC-Twitch-Scripts/wiki/Script-Documentation#rock-paper-scissors)  
@@ -71,67 +72,54 @@ Note: in order to actually HEAR the sound effect that you have set for a jackpot
 
 ## Slots Version 2.0  
 
-[slots.50x.v2.mrc](http://raw.githubusercontent.com/Blasman/mIRC-Twitch-Scripts/master/slots.50x.v2.mrc) **50x Version**  
-[slots.10x.v2.mrc](http://raw.githubusercontent.com/Blasman/mIRC-Twitch-Scripts/master/slots.10x.v2.mrc) **10x Version**  
+[slots.v2.mrc](http://raw.githubusercontent.com/Blasman/mIRC-Twitch-Scripts/master/slots.10x.v2.mrc)  
 Do not use in conjunction with Slot Machine Classic.  
 
 **IMPORTANT: Please be sure that you are using the LATEST BlasBot.mrc file from this GitHub, otherwise this game may not work.**  
 
 ![!Slot Machine Example](http://i.imgur.com/QoWDGAf.png)  
+![!Slot Machine Example](http://i.imgur.com/4G6BoPz.png)  
+![!Slot Machine Example](http://i.imgur.com/qXtB1Jq.png)  
+![!Slot Machine Example](http://i.imgur.com/MeIMwZ9.png)  
+![!Slot Machine Example](http://i.imgur.com/yafdAf4.png)  
 
-This is a new and much improved version of Slot Machine Classic, although the reels and payouts are much different. You will be asked to enter most information in input boxes when you first load the script.  You can right click your status or channel window in mIRC and select the "!Slot" context menu that appears and easily view and set the following: enable/disable !slot, emotes used, cost to play, user cooldown, house edge/odds of winning, all reels speeds, WHISPER mode, lever pull message, and slot lose message.  
+This is a new and much improved version of Slot Machine Classic, although the reels and payouts are much different. You will be asked to enter most information in input boxes when you first load the script.  You can right click your status or channel window in mIRC and select the "!Slot" context menu that appears and easily view and set the following: enable/disable !slot, emotes used, cost to play, user cooldown, house edge/odds of winning, all reels speeds, WHISPER mode, lever pull message, slot lose message, etc.  
 
-**Game Details (for 50x Version):**  
+**Game Details:**  
 
-The game requires you to specify seven emotes to be used. The user needs to match three emotes to win. The seven emotes are worth 1x, 2x, 3x, 5x, 10x, 25x, and 50x the users bet. The lower the payout multiplier, the higher the odds of receiving that multiplier during any given winning game.  
+The game requires you to specify five emotes to be used. The user needs to match three emotes to win. The five emotes are worth 1x, 2x, 3x, 5x and 10x the users bet. The lower the payout multiplier, the higher the odds of receiving that multiplier during any given winning game.  
 
-The "houseedge" option needs some explanation as it can be confusing. The default value is "0" which means that the user will break even in the long term. At this value, the odds of getting a winning spin on the !slot is 31.33%. If set to "100" then the user will ALWAYS lose. If it is set to "-100" then the user will ALWAYS win.  
-Some other examples:  
-If the value is set to "-45.624" then the user will win TWICE as much in the long term. For every 1 point wagered, they will win 2 points back. This is because they will be getting a winning spin twice as often, 62.66% of the time instead of 31.33% of the time.  
-If the value is set to "-4.5624" then the user will win 10% more in the long term. For every 10 points wagered, they will win 11 points back. This is because they will be getting a winning spin 10% more often, 34.46% of the time instead of 31.33% of the time.  
-If the value is set to "50" then the user will DOUBLE their losses. They will win 1 point for every 2 points wagered. This is because they will be getting a winning spin half as often, 15.67% of the time instead of 31.33% of the time.  
+The "houseedge" option needs some explanation as it can be confusing. The default value is "0" which means that the user will break even in the long term. At this value, the odds of getting a winning spin on the !slot is 42.67%. If set to "100" then the user will ALWAYS lose. If it is set to "-100" then the user will ALWAYS win. To give users a slight edge in their favor, you could choose a low negative value such as -10 or -20. To rob users of their currency slightly more often, you could say a low postive value such as 10 or 20. In my opinion, the game is much more enjoyable with a decent negative value such as -20.  
 
-**Game Details (for 10x Version):**  
+With a "houseedge" of 0, the following are the odds of the outcome on any given slot game:  
+lose    = 57.333%  
+1x win  = 20%  
+2x win  = 10%  
+3x win  = 6.667%  
+5x win  = 4%  
+10x win = 2%  
 
-Similar to the 50x version, except that there are no 50x and 25x payout options. Therefor, the odds of a winning outcome in general are increased.  
-
-**More technical details:**  
-
-**50x Version**: With a "houseedge" of 0, the following are the odds of the outcome on any given slot game:  
-lose = 68.67%  
-1x  = 14.286%  
-2x  =  7.143%  
-3x  =  4.762%  
-5x  =  2.857%  
-10x =  1.429%  
-25x =  0.571%  
-50x =  0.286%  
-
-**10x Version**: With a "houseedge" of 0, the following are the odds of the outcome on any given slot game:  
-lose = 57.333%  
-1x  = 20%  
-2x  = 10%  
-3x  = 6.667%  
-5x  = 4%  
-10x = 2%  
-
-I also have some basic FFZ emotes that may be used for the Slot Machine at http://www.frankerfacez.com/emoticons/user/blasman13 if desired. Note that these will not display correctly if using the WHISPER mode.  
+I also have some basic FFZ emotes that may be used for the Slot Machine at http://www.frankerfacez.com/emoticons/user/blasman13 if desired. Note that these will not display correctly if using the WHISPER mode. I have removed the 50x version of the slots from the GitHub as it was too much effort to maintain updating two versions and I felt that the 10x version was more enjoyable for my viewers.  
 
 **Command List:**  
 
 You may also type !slots instead of !slot, as they will both do the same.  
 **!slot #** ::: plays the game and bets # amount of points on the slot machine.  (example: **!slot 100**)  
 **!slot** ::: typed by itself will give info on how to play the game.  
-**!slot on** ::: Mod Only.  Turn the game on.  
-**!slot off** ::: Mod Only.  Turn the game off.  
-**!slot houseedge #** ::: Mod Only.  Change the houseedge of the !slot.  
-**!slot whispers on** ::: Mod Only.  Turn on WHISPER mode.  
-**!slot whispers off** ::: Mod Only.  Turn off WHISPER mode.  
-**!slot minbet #** ::: Mod Only.  Change the minimum amount of channel currency that is required to be wagered for a game of !slot.  
-**!slot maxbet #** ::: Mod Only.  Change the maximum amount of channel currency that is required to be wagered for a game of !slot.  
-**!slot cd #** ::: Mod Only.  Change the cooldown time for !slot.  
-**!slot emotes emote1 emote2** ::: Mod Only.  Set the emotes that !slot uses by adding them to this command.  
-**!myslot** ::: Check your own individual !slot statistics. Mods may also use "!myslot username" to check another user. This command can be disabled in the context menu.  
+**!slot on** ::: Mod Only. Turn the game on.  
+**!slot off** ::: Mod Only. Turn the game off.  
+**!slot houseedge #** ::: Mod Only. Change the houseedge of the !slot.  
+**!slot whispers on** ::: Mod Only. Turn on WHISPER mode.  
+**!slot whispers off** ::: Mod Only. Turn off WHISPER mode.  
+**!slot minbet #** ::: Mod Only. Change the minimum amount of channel currency that is required to be wagered for a game of !slot.  
+**!slot maxbet #** ::: Mod Only. Change the maximum amount of channel currency that is required to be wagered for a game of !slot.  
+**!slot cd #** ::: Mod Only. Change the cooldown time for !slot.  
+**!slot emotes emote1 emote2** ::: Mod Only. Set the emotes that !slot uses by adding them to this command.  
+**!myslots** ::: Check your own individual !slot statistics. Mods may also use "!myslot username" to check another user. This command can be disabled in the context menu.  
+**!slot stats**  
+**!slot addicts**  
+**!slot winners**  
+**!slot netwinners**  
 
 ## !PayActive Command  
 
@@ -199,6 +187,42 @@ This script is designed to help with Raiding other channels. After typing "!raid
 Added a **!topraiders** command that will list the top 10 users who have raided with you. Type **!raidtopcmd** in channel to enable it.  
 Added a **!raidforce [user]** command that will FORCE a raid on a specific user. This is to bypass Twitch API checks to see if the user is valid and that the user is currently live before allowing a raid with the standard **!raid [user]** command.  
 **Current raids.mrc script requires the latest version of BlasBot.mrc! Be sure that your BlasBot.mrc is version 1.0.0.5 or higher!**  
+
+## Jackbox Party Pack Helper  
+
+[jackbox.mrc](http://raw.githubusercontent.com/Blasman/mIRC-Twitch-Scripts/master/jackbox.mrc)  
+
+![Jackbox Party Pack Helper Example](http://i.imgur.com/WHtOXpe.png)  
+![Jackbox Party Pack Helper Example](http://i.imgur.com/sFXLkEs.png)  
+![Jackbox Party Pack Helper Example](http://i.imgur.com/aTSIMTJ.png)  
+![Jackbox Party Pack Helper Example](http://i.imgur.com/c9S5lXo.png)
+
+This purpose of this script is to ease and automate the process of distributing the four character entry code for Jackbox Party Pack games. How it works is simple. The streamer or a moderator simply whispers the code to the bot using "!code XXXX" and then a message is displayed in chat saying that anyone that meets the requirements may simply request a code by typing "!code" in chat.  
+
+You may set ANY combination (including none) of the various requirements for users to be able to receive a code by typing !code. If they do not meet all of the requirements that you set, then they will be whispered a message saying that they do not meet the requirements.  
+
+**Follower** ::: Must be a follower of the channel. You may also set an optional amount of time that the user must have been following for.  
+**Subscriber** ::: Must be a subscriber of the channel (Twitch, GameWisp, or External).  
+**Regular** ::: Must be a regular in AnkhBot.  
+**Minimum Minutes** ::: Must have spent at least X amount of minutes in the channel.  
+**Minimum Points** ::: Must have at least X amount of channel currency (costs nothing to request a code).  
+
+I have also added a feature that allows Subscribers of the channel to receive the code before non-Subscribers. You may set an optional timer in the script for this. For example, if the timer is set to 30 seconds, then all Subscribers will begin receiving the code immediatly when they request it with !code. All non-Subscribers would begin receiving the code that they requested once 30 seconds has passed since your Bot's message was displayed in chat. They may still request a !code immediatly, yet they will simply not be whispered until the 30 seconds from the Bot's message has passed. This allows priority for Subscribers while still giving a chance for everyone to join the game.  
+
+__**Commands**__  
+
+**!code XXXX** ::: Mod Only. To be Whispered to the bot. This will set the code for the game and have the bot display a message in chat saying that anyone that meets the requirements may request a code using the !code command.  
+**!code** ::: Once a code has been inputted with the above command, any users that meet the requirements may request a code using this command in chat.  
+**!allin** ::: Mod Only. Once the Jackbox Party Pack game is ready to start or has just started, this command will display the code in chat for everyone to join the audience as well as end all script processing.  
+**!cancel** ::: Mod Only. If the Jackbox Party Pack game never gets started for whatever reason, then use this instead of !allin to end all script processing.  
+**!invite user1 user2 user3...** ::: Mod Only. For convenience, you may use this command with any number of user names after it to have the bot whisper the code to all those users.  
+**!allow username** ::: Mod Only. Add a user as a special exception to any requirements set to request a code. Users added to this 'allow list' may bypass any requirements to request a code.  
+**!deny username** ::: Mod Only. Add a user to the 'deny list.' Users added to this list may never request a code.  
+**!jackbox** ::: Generic command informing users to go to jackbox.tv to join the game.  
+**!jackbox perm [permissions]** ::: Mod Only. Set the required permissions for users to be able to request a code. 'fo' for Follower. 'fo#' for Follower for at least # minutes. 'su' for Subscriber. 're' for Regular in AnkhBot. 'mm#' for Minimum Minutes spent in the channel. 'mp#' for Minimum Points.  
+*Example:* **!jackbox perm fomm60** ::: This would set the requirements to "Must be a Follower and have spent 60 Minutes in the channel."  
+*Example:* **!jackbox perm fo120su** ::: This would set the requirements to "Must be a Follower for at least 120 Minutes and be Subscribed to the channel."  
+**!jackbox timer #** ::: Mod Only. Set the optional timer for Subscribers to be able to receive the code early. Set to 0 to disable.  
 
 ## Advanced AutoHost Version 2  
 
