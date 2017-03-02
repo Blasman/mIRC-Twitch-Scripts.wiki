@@ -212,17 +212,28 @@ I have also added a feature that allows Subscribers of the channel to receive th
 __**Commands**__  
 
 **!code XXXX** ::: Mod Only. To be Whispered to the bot. This will set the code for the game and have the bot display a message in chat saying that anyone that meets the requirements may request a code using the !code command.  
+
 **!code** ::: Once a code has been inputted with the above command, any users that meet the requirements may request a code using this command in chat.  
+
 **!allin** ::: Mod Only. Once the Jackbox Party Pack game is ready to start or has just started, this command will display the code in chat for everyone to join the audience as well as end all script processing.  
+
 **!cancel** ::: Mod Only. If the Jackbox Party Pack game never gets started for whatever reason, then use this instead of !allin to end all script processing.  
+
 **!invite user1 user2 user3...** ::: Mod Only. For convenience, you may use this command with any number of user names after it to have the bot whisper the code to all those users.  
+
 **!allow username** ::: Mod Only. Add a user as a special exception to any requirements set to request a code. Users added to this 'allow list' may bypass any requirements to request a code.  
+
 **!deny username** ::: Mod Only. Add a user to the 'deny list.' Users added to this list may never request a code.  
+
 **!jackbox** ::: Generic command informing users to go to jackbox.tv to join the game.  
+
 **!jackbox perm [permissions]** ::: Mod Only. Set the required permissions for users to be able to request a code. 'fo' for Follower. 'fo#' for Follower for at least # minutes. 'su' for Subscriber. 're' for Regular in AnkhBot. 'mm#' for Minimum Minutes spent in the channel. 'mp#' for Minimum Points.  
 *Example:* **!jackbox perm fomm60** ::: This would set the requirements to "Must be a Follower and have spent 60 Minutes in the channel."  
 *Example:* **!jackbox perm fo120su** ::: This would set the requirements to "Must be a Follower for at least 120 Minutes and be Subscribed to the channel."  
+Typing **!jackbox perm** without any additional parameters will post the current requirements in chat.  
+
 **!jackbox timer #** ::: Mod Only. Set the optional timer for Subscribers to be able to receive the code early. Set to 0 to disable.  
+Typing **!jackbox timer** without any additional parameters will post the current timer in chat.  
 
 ## Advanced AutoHost Version 2  
 
