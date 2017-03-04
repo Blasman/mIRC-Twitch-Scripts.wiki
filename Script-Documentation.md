@@ -221,9 +221,11 @@ __**Commands**__
 
 **!invite user1 user2 user3...** ::: Mod Only. For convenience, you may use this command with any number of user names after it to have the bot whisper the code to all those users.  
 
-**!allow username** ::: Mod Only. Add a user as a special exception to any requirements set to request a code. Users added to this 'allow list' may bypass any requirements to request a code.  
+**!allow add username** ::: Mod Only. Add a user as a special exception to any requirements set to request a code. Users added to this 'allow list' may bypass any requirements to request a code.  
+**!allow rem username** ::: Mod Only. Remove a user from the 'allow list.'  
 
-**!deny username** ::: Mod Only. Add a user to the 'deny list.' Users added to this list may never request a code.  
+**!deny add username** ::: Mod Only. Add a user to the 'deny list.' Users added to this list may never request a code.  
+**!deny rem username** ::: Mod Only. Remove a user from the 'deny list.'  
 
 **!jackbox** ::: Generic command informing users to go to jackbox.tv to join the game.  
 
