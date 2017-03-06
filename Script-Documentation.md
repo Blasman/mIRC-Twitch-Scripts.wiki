@@ -72,7 +72,7 @@ Note: in order to actually HEAR the sound effect that you have set for a jackpot
 
 ## Slots Version 2.0  
 
-[slots.v2.mrc](http://raw.githubusercontent.com/Blasman/mIRC-Twitch-Scripts/master/slots.10x.v2.mrc)  
+[slots.v2.mrc](http://raw.githubusercontent.com/Blasman/mIRC-Twitch-Scripts/master/slots.v2.mrc)  
 Do not use in conjunction with Slot Machine Classic.  
 
 **IMPORTANT: Please be sure that you are using the LATEST BlasBot.mrc file from this GitHub, otherwise this game may not work.**  
