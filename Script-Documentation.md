@@ -286,6 +286,8 @@ Example: **BlasBot: We are now hosting Blasman13 who is playing Watch Dogs for 6
 
 **Force search for new host on any tier after X amount of time:** Configurable. Default/recommended is OFF. When the autohost begins searching for a new host and you have been hosting a channel for X amount of time, then this setting will FORCE a search for a new host. This effects all tiers, including tier 1. As always, the search for a new host will begin from tier 1.    
 
+**Only host live streams and do NOT host streams that are playing VODs:** Possible settings are ON or OFF. Default is ON. Change this to OFF if you would like the autohost script to also host channels that are streaming VODs.    
+
 __**Commands**__    
 
 You may type these commands in your channel. If you have the mTwitch.Core script loaded (or another script to enable whispers), you can also whisper these commands to your bot to have your bot reply back to you via whisper with a response.
