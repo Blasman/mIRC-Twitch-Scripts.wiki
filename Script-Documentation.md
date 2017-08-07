@@ -239,7 +239,7 @@ Typing **!jackbox timer** without any additional parameters will post the curren
 
 ## Advanced AutoHost Version 2  
 
-[autohost.mrc](http://raw.githubusercontent.com/Blasman/mIRC-Twitch-Scripts/master/autohost.mrc) BETA  
+[autohost.mrc](http://raw.githubusercontent.com/Blasman/mIRC-Twitch-Scripts/master/autohost.mrc)   
 
 ![Autohost Script Example](http://i.imgur.com/jsRN8Us.png)
 
